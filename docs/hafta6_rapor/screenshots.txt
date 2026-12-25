@@ -1,0 +1,2 @@
+ekran_menu.png|Şekil 1. Ana menü: yeni simülasyon, demo haritaları ve çıkış
+ekran_simulasyon.png|Şekil 2. Simülasyon ekranı: 3×3 ızgara demo haritası, altta oynatma düğmeleri, sağ üstte anlık ölçütler

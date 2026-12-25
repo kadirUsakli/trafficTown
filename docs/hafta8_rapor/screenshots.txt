@@ -1,0 +1,3 @@
+ekran_yaya.png|Şekil 1. T kavşağı ve yaya geçitleri: yayalar kaldırımda bekliyor, yaya fazında karşıya geçiyor
+ekran_isi.png|Şekil 2. Isı haritası (3×3 ızgara): araçların en çok beklediği hücreler kırmızı
+ekran_arkaplan.png|Şekil 3. Örnek harita arka planı (%70 saydam) ve ölçek aracıyla iki yaya geçidi arası ölçüm

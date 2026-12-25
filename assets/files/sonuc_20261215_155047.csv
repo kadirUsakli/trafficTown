@@ -1,0 +1,28 @@
+﻿Kontrolcü;Q-learning (6234 durum)
+Talep profili;Sabah piki (varsayımsal)
+Başlangıç saati;08:00
+Tohum;1
+Durum;Tamamlandı
+Simülasyon süresi (sn);588
+Hedefe ulaşan araç;248 / 248
+Ort. yolculuk (sn);84,70
+Ort. bekleme (sn);68,76
+Ort. kuyruk;24,90
+En büyük kuyruk;5
+Çarpışma;0
+Çakışan yeşil;0
+Karşıya geçen yaya;0
+Ort. yaya beklemesi (sn);0,00
+
+Kavşak x;Kavşak z;Tür;Ort. kuyruk;En büyük;Geçen;Ort. bekleme (sn);Çarpışma
+2;2;ışıklı;2,67;5;91;17,23;0
+6;2;ışıklı;3,52;5;94;21,93;0
+10;2;ışıklı;2,18;5;100;12,76;0
+2;6;ışıklı;4,27;5;94;26,73;0
+4;6;ışıklı;2,43;5;76;18,79;0
+6;6;ışıklı;3,61;5;67;31,63;0
+10;6;ışıklı;1,19;4;66;10,52;0
+2;10;ışıklı;1,15;4;82;8,16;0
+4;10;ışıksız;0,48;4;67;4,28;0
+6;10;ışıklı;2,35;5;85;16,16;0
+10;10;ışıklı;1,06;4;90;6,85;0

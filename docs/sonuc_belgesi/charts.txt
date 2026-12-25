@@ -1,0 +1,4 @@
+bekleme.png|Şekil 1. Test senaryolarında ortalama bekleme (30 tekrar, hata çubukları %95 güven aralığı; * kasaba haritası eğitimde kullanılmadı)
+ablasyon.png|Şekil 2. Q-learning ayarlarının test senaryolarındaki ortalama beklemesi
+d3.png|Şekil 3. Çok kavşaklı deney: ortalama bekleme ve kavşak tıkanma süresi
+dqn.png|Şekil 4. Dört kontrolcünün test senaryolarında ortalama beklemesi (DQN dahil, 30 tekrar)

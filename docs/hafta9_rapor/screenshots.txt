@@ -1,0 +1,2 @@
+ekran_simulasyon.png|Şekil 1. Simülasyon ekranı: araçlar ve ışıklar, sağ üstte canlı özet
+ekran_karsilastirma.png|Şekil 2. Karşılaştırma modu: aynı harita ve tohumlarla kontrolcülerin yan yana sonuçları

@@ -1,0 +1,4 @@
+ekran_karsilastirma.png|Şekil 1. Karşılaştırma modu: 3×3 ızgara, 10 tohum, üç kontrolcü
+ekran_egitim.png|Şekil 2. Eğitim (Train) ekranı: ilerleme, öğrenme eğrisi ve model kaydı
+ekran_gecmis.png|Şekil 3. Geçmiş simülasyonlar: SQLite kayıtları, tıklanan kayıt yeniden oynatılır
+ekran_bozuk_kayit.png|Şekil 4. Bozuk veritabanı dosyasında uygulama çalışmaya devam ediyor ve mesaj veriyor

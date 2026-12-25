@@ -1,0 +1,2 @@
+bekleme.png|Şekil 5. Test senaryolarında ortalama bekleme (30 tekrar, hata çubukları %95 güven aralığı; * kasaba haritası eğitimde kullanılmadı)
+ablasyon.png|Şekil 6. Q-learning ayarlarının test senaryolarındaki ortalama beklemesi ve Webster kontrol

@@ -1,0 +1,135 @@
+</head>
+<body>
+
+<h1 class="form">TAKIM KAPTANI GERİ BİLDİRİM FORMU</h1>
+
+<h2 class="part">Bölüm 1 - Takım Bilgileri</h2>
+<table class="info">
+<tr><td>Ekip Adı:</td><td>33. Ekip</td></tr>
+<tr><td>Takım Kaptanı:</td><td>Hasan Cem Eren</td></tr>
+<tr><td>Ekip Üyeleri:</td><td>Abdulkadir Uşakli<br>Hasan Cem Eren<br>Semih Arda Pirlioğlu</td></tr>
+<tr><td>Proje Başlığı:</td><td>Simülasyonda araç yoğunluğuna göre trafik ışığı sürelerinin ayarlanması</td></tr>
+</table>
+
+<h2 class="part">Bölüm 2 - Ekip içi Çalışma Süreci</h2>
+<table class="check">
+<tr><th>Kriter</th><th>√</th><th>X</th></tr>
+<tr><td>Ekip içi iletişim düzenliydi</td><td>√</td><td></td></tr>
+<tr><td>Görev dağılımı netti</td><td>√</td><td></td></tr>
+<tr><td>Tüm üyeler sürece aktif katıldı</td><td>√</td><td></td></tr>
+<tr><td>Toplantılar planlandığı şekilde yapıldı</td><td>√</td><td></td></tr>
+<tr><td>Zaman yönetimi yeterliydi</td><td>√</td><td></td></tr>
+<tr><td>Ekip içi anlaşmazlıklar uygun şekilde çözüldü</td><td>√</td><td></td></tr>
+</table>
+
+<h2 class="part">Bölüm 3 - Projenin İlerleme Durumu</h2>
+<table class="check">
+<tr><th>Kriter</th><th>√</th><th>X</th></tr>
+<tr><td>Problem tanımı netleşti</td><td>√</td><td></td></tr>
+<tr><td>İş paketleri tanımlandı</td><td>√</td><td></td></tr>
+<tr><td>Sorumlular belirlendi</td><td>√</td><td></td></tr>
+<tr><td>Proje başlangıç çıktıları oluşturuldu</td><td>√</td><td></td></tr>
+<tr><td>Haftalık kilometre taşları karşılandı (M9: final sunumu hazır, proje teslime hazır)</td><td>√</td><td></td></tr>
+<tr><td>Her görevin “bitti sayılır” ölçütü denenerek doğrulandı</td><td>√</td><td></td></tr>
+</table>
+
+<div class="uni">T.C.<br>FIRAT ÜNİVERSİTESİ<br>MÜHENDİSLİK FAKÜLTESİ<br>BİLGİSAYAR MÜHENDİSLİĞİ<br>BİLGİSAYAR MÜHENDİSLİĞİ TASARIM DERSİ PROJESİ KAPSAMINDA<br>TAKIM ÇALIŞMASI PROJESİ</div>
+
+<h2>1. GİRİŞ</h2>
+<p>Geleneksel trafik ışığı sistemlerinde çevrim süresi, faz planı ve faz süreleri önceden belirlenmiş ve sabittir [1]; bu nedenle anlık değişen trafik yoğunluğuna uyum sağlayamazlar. Bu proje; kullanıcının ızgara üzerine kendi yol, kavşak ve trafik ışığı düzenini yerleştirebildiği, GlistEngine [8] ile geliştirilen ve 3B modellerle izometrik bir bakış açısı sunan bir masaüstü simülasyonu ve bu simülasyonda araç yoğunluğuna göre ışık sürelerini belirleyen kontrolcüleri konu almaktadır. Öğrenen kontrolcülerin (Q-learning ve derin Q-ağı) başarımı, sabit zamanlı ve kural tabanlı (Webster) kontrolle karşılaştırılmıştır.</p>
+
+<h3>Hafta 9 İlerleme Özeti</h3>
+<p>Dokuzuncu hafta planın son haftasıdır. Yeni özellik eklenmedi; bu hafta projenin teslime ve final sunumuna hazırlanması yapıldı:</p>
+<ul>
+<li><b>Son doğrulama:</b> Test programındaki 80 kontrolün tamamı geçti. Deney programı baştan çalıştırıldı ve dört kontrolcünün test sonuçları yeniden üretildi (Tablo 4); Q-learning sonuçları 7. ve 8. hafta raporlarındakilerle birebir aynı çıktı.</li>
+<li><b>Final sunumu:</b> 11 slaytlık sunum derin Q-ağı sonuçlarıyla güncellendi. Her üye kendi bölümünü anlatıyor: simülasyon ve güvenlik (Hasan Cem Eren), kontrolcüler ve sonuçlar (Abdulkadir Uşakli), arayüz ve veri (Semih Arda Pirlioğlu).</li>
+<li><b>Sonuç belgesi ve README:</b> Derin Q-ağı sonuçları ve sınırlamaları eklendi; README'ye dördüncü kontrolcü ve test sayısı işlendi.</li>
+<li><b>Proje tamamlandı:</b> İş planındaki 43 görevin 43'ü bitti; isteğe bağlı üç görev (CSV, ısı haritası, derin Q-ağı) de yapıldı (Tablo 2).</li>
+</ul>
+
+<h3>1.1. Amaç ve Hedefler</h3>
+<p><b>Projenin temel amacı</b> değişmemiştir. Hedeflerin proje sonundaki durumu Tablo 1'de verilmiştir.</p>
+<table>
+<tr><th style="width:22pt">No</th><th>Hedef (Hafta 2 raporundaki tanım)</th><th>Hafta 9 (final) durumu</th></tr>
+<tr><td>1</td><td>İzometrik simülasyon ortamı: yol, kavşak ve ışık yerleştirme; her aracın başlangıç ve hedefi; tüm araçlar varınca bitiş</td><td><b>Tamam.</b> T kavşağı, yaya geçidi ışığı, harita arka planı ve ölçek aracı da var.</td></tr>
+<tr><td>2</td><td>Oynatma ve hızlandırma kontrolleri; zaman kalırsa geri sarma</td><td><b>Tamam.</b> Geri sarma ve ısı haritası da var.</td></tr>
+<tr><td>3</td><td>Kuyruk verisinden ışık fazlarını yöneten pekiştirmeli öğrenme kontrolcüsü; Train tuşu</td><td><b>Tamam.</b> Tablolu Q-learning ve derin Q-ağı (DQN) var; Train tuşu arka planda çok iş parçacıklı eğitim yapıyor.</td></tr>
+<tr><td>4</td><td>Sonuç sayfasında yolculuk/bekleme süresi, kuyruk ve varan araç gibi ölçütler</td><td><b>Tamam.</b> Sonuçlar SQLite'a kaydediliyor ve CSV olarak dışa aktarılıyor.</td></tr>
+<tr><td>5</td><td>Öğrenen kontrolcüyü sabit zamanlı ve kural tabanlı kontrolle karşılaştırmak</td><td><b>Tamam.</b> Dört senaryoda, 30 tekrarlı eşleştirilmiş t-testiyle karşılaştırıldı; sonuç belgesi hazır.</td></tr>
+</table>
+<p class="caption">Tablo 1. Proje hedeflerinin son durumu</p>
+
+<h2>2. YÖNTEM VE BU HAFTA YAPILANLAR</h2>
+<p>Parantez içindeki kodlar iş planındaki görev numaralarıdır.</p>
+<p><b>Son doğrulama (İP 6):</b> Test programı (<i>tests/build_tests.sh</i>) motor olmadan derlenip çalıştırıldı; 80 kontrolün tamamı geçti. Deney programı (<i>tests/build_tests.sh experiments</i>) Q-learning ve DQN'i eğitim senaryolarında eğitip dört test senaryosunda dört kontrolcüyü aynı 30 tohumla koşturdu. Uygulama Linux'ta (cmake ve ninja) hatasız derlendi.</p>
+<p><b>Final sunumu (D6):</b> Slaytlara derin Q-ağı sonucu ve sınırlaması eklendi; konuşmacı dağılımı üyelerin görevlerine göre düzenlendi. Sunum akışı: proje ve amaç, simülasyon çekirdeği ve güvenlik katmanı, kontrolcüler, sonuçlar, arayüz ve veri katmanı, sınırlamalar ve sonuç.</p>
+<p><b>Sonuç belgesi ve README (D5, D6):</b> Sonuç belgesine DQN sonuçları (Şekil 4) ve ağın ayrıca ayarlanmadığı notu eklendi; README'ye DQN kontrolcüsü, eğitimi ve test sayısı yazıldı.</p>
+<p><b>Sınırlamalar:</b> Talep profilleri gerçek trafik sayımına dayanmadığı için sonuçlar mutlak değil, kontrolcülerin aynı koşullardaki göreli karşılaştırmasıdır. Modelde her yönde tek şerit vardır, korumalı sola dönüş yoktur ve yayalar basit bir modelle temsil edilir. Test senaryoları 5 dakikalık sabah pikidir.</p>
+<!--SCREENSHOTS-->
+
+<h3>2.1. Görevlerin Doğrulanması</h3>
+<p>İş planındaki tüm görevler proje boyunca haftalık raporlarda "bitti sayılır" ölçütleriyle doğrulanmıştır. Son durum Tablo 2'de özetlenmiştir; bu hafta bütün ölçütler test programı ve deney programı yeniden çalıştırılarak tekrar denendi.</p>
+<table>
+<tr><th style="width:70pt">Hafta</th><th>Görevler</th><th style="width:70pt">Durum</th></tr>
+<tr><td>Hafta 1</td><td>S1 ızgara ve dünya veri modeli; S2 simülasyon döngüsü ve tohumlu RNG; S3 yol ağı grafiği ve rota; C1 sanal saat ve talep profilleri; C2 Q tablosu; A1 proje kurulumu; A2 3B modeller ve lisans; E1 izometrik kamera</td><td>Tamamlandı</td></tr>
+<tr><td>Hafta 2</td><td>S4 araç modeli; S5 sinyal modeli; S6 güvenlik katmanı; C3 kontrolcü arayüzü ve sabit zamanlı; C4 metrikler; C5 Webster; E2–E4 editör, ışık kuralları, başlangıç ve hedef</td><td>Tamamlandı</td></tr>
+<tr><td>Hafta 3</td><td>S7 tıkanma; S10 çizimsiz koşu; E5 canlandırma; C6 durum kodlayıcı; C7 Q-learning kontrolcüsü; E6 doğrulama arayüzü; U3 ana menü; U4 Esc menüsü</td><td>Tamamlandı</td></tr>
+<tr><td>Hafta 4–5</td><td>S8 geri sarma; D1 karşılaştırma modu; C8 komşu bilgisi; C9 eğitim ve test kümeleri; C10 çok iş parçacıklı eğitim; U1 oynatma kontrolleri; U2 sonuç paneli ve Train; U5 SQLite geçmiş; D4 demo haritaları; D2 deney ve istatistik</td><td>Tamamlandı</td></tr>
+<tr><td>Hafta 6–7</td><td>Kod düzeninin yenilenmesi; D2, C9, D4 yeniden doğrulandı; D1, C8, C10, U2, U5 ve O1 (CSV dışa aktarma) tamamlandı</td><td>Tamamlandı</td></tr>
+<tr><td>Hafta 8</td><td>S9 T kavşağı ve yaya geçidi; O2 ısı haritası; U6 harita arka planı ve ölçek; D3 çok kavşaklı deney; D5 sonuç belgesi; D6 slaytlar ve README; O3 derin Q-ağı</td><td>Tamamlandı</td></tr>
+<tr><td>Hafta 9</td><td>Son doğrulama, final sunumu ve teslim hazırlığı</td><td>Tamamlandı</td></tr>
+</table>
+<p class="caption">Tablo 2. İş planındaki görevlerin hafta hafta son durumu</p>
+
+<h2>3. PROJE YÖNETİMİ</h2>
+<h3>3.1. Takım Üyeleri Tanımı</h3>
+<table>
+<tr><th class="center" style="width:40pt">Üye No</th><th class="center">Numara</th><th class="center">Adı Soyadı</th><th class="center">Görevi</th></tr>
+<tr><td class="center">1</td><td class="center">230260079</td><td class="center">Abdulkadir Uşakli</td><td class="center">Kontrolcü ve Eğitim Geliştiricisi / Test Sorumlusu</td></tr>
+<tr><td class="center">2</td><td class="center">230260078</td><td class="center">Hasan Cem Eren</td><td class="center">Takım Kaptanı (Hafta 9) / Simülasyon Tasarımcısı ve Geliştiricisi</td></tr>
+<tr><td class="center">3</td><td class="center">240260172</td><td class="center">Semih Arda Pirlioğlu</td><td class="center">Arayüz ve Veri Katmanı Geliştiricisi</td></tr>
+</table>
+
+<h3>3.2. Görev Dağılımı ve Bu Haftaki Durum</h3>
+<table>
+<tr><th style="width:80pt">Sorumlu</th><th style="width:48pt">İP</th><th>Bu hafta tamamlanan görevler</th><th style="width:60pt">Durum</th></tr>
+<tr><td>Hasan Cem Eren</td><td>İP 2, İP 6, İP 7</td><td>Simülasyon ve güvenlik bölümünün sunumu; simülasyon çekirdeğinin son doğrulaması; haftalık rapor</td><td>Tamamlandı</td></tr>
+<tr><td>Abdulkadir Uşakli</td><td>İP 4, İP 6, İP 7</td><td>Kontrolcüler ve sonuçlar bölümünün sunumu; sonuç belgesine DQN sonuçlarının eklenmesi; deneylerin yeniden çalıştırılması</td><td>Tamamlandı</td></tr>
+<tr><td>Semih Arda Pirlioğlu</td><td>İP 3, İP 5, İP 7</td><td>Arayüz ve veri bölümünün sunumu; README'nin son hali</td><td>Tamamlandı</td></tr>
+<tr><td>Tüm Takım</td><td>İP 6, İP 7</td><td>Entegrasyon kontrolü, sunum provası, final sunumu</td><td>Tamamlandı</td></tr>
+</table>
+<p class="caption">Tablo 3. Üyelere göre bu haftaki görevler</p>
+<p>Planlanan görev yoktur: 9. hafta, projenin son haftasıdır ve final sunumu bu haftada yapılır.</p>
+
+<h2>4. SONUÇLAR VE DEĞERLENDİRME</h2>
+<p>Aşağıdaki sonuçlar, eğitimde hiç kullanılmayan test senaryolarında dört kontrolcünün aynı 30 tohumla koşturulmasından elde edilmiştir (sabah piki, 08:00, 5 dakika; * kasaba haritası eğitimde kullanılmadı). Parantez içinde standart sapma, son sütunda tamamlanan koşu sayısı verilmiştir. Hiçbir koşuda çarpışma ve çakışan yeşil olmamıştır.</p>
+<table class="data">
+<tr><th>Senaryo</th><th>Kontrolcü</th><th class="num">Ort. bekleme (sn)</th><th class="num">Ort. yolculuk (sn)</th><th class="num">Tamamlanan koşu</th><th class="num">Çarpışma</th></tr>
+<!--TABLE4-->
+</table>
+<p class="caption">Tablo 4. Test senaryolarında dört kontrolcünün karşılaştırması, 30 tekrar ortalaması (parantez içinde standart sapma)</p>
+<!--CHARTS-->
+<p><b>Genel değerlendirme:</b></p>
+<ul>
+<li><b>Çok kavşaklı ağlarda öğrenen kontrolcüler kazanıyor:</b> 3×3 ızgarada Q-learning sabit zamanlıya göre %44, Webster'a göre %17 daha az bekletti (p &lt; 0,01); DQN daha da iyi sonuç verdi (14,9 sn). Koridorda Q-learning sabit zamanlıya göre %33 az bekletti ve Webster'la aynı düzeydedir.</li>
+<li><b>Tek kavşakta Webster en iyisi:</b> Tek ve yoğun bir kavşakta Q-learning (58,7 sn) ve DQN (81,8 sn), Webster'ın (42,5 sn) gerisinde kaldı. Q-learning'de bunun nedeni, 6. haftada incelendiği gibi fazın sık değişmesi ve her geçişin sarı ve tam kırmızı süresi kadar kapasite kaybettirmesidir; DQN için ayrı bir neden analizi yapılmadı.</li>
+<li><b>Genelleme:</b> Eğitimde görülmeyen kasaba haritasında Q-learning, sabit zamanlıdan %23 az bekletti ve Webster'la aynı düzeyde kaldı; DQN bu haritada Webster'ın gerisinde kaldı.</li>
+<li><b>Güvenlik:</b> Güvenlik katmanı sayesinde hiçbir kontrolcüyle, hiçbir koşuda çarpışma veya çakışan yeşil olmadı.</li>
+</ul>
+<p><b>Karşılaşılan sorunlar:</b> Tek kavşakta öğrenen kontrolcülerin Webster'ın gerisinde kalması projenin açık sorunu olarak kaldı. Faz geçişi maliyetini artırmak bir haritada iyileştirme, başka bir haritada kötüleşme getirdi; tek bir ayar her haritada en iyi sonucu vermedi. Bu nedenle ayar, test sonuçlarına bakılarak değil, Q-learning için eğitim bölümlerindeki başarıya göre seçildi.</p>
+<p><b>Gelecek çalışmalar:</b> Gerçek trafik sayımlarıyla talep profilleri, çok şeritli ve korumalı sola dönüşlü kavşak modeli, harita başına ayarlanan faz geçişi maliyeti ve DQN için hiperparametre ayarı.</p>
+
+<h2>5. PROJE DOSYALARININ BULUNDUĞU LİNK(DRIVE, GITHUP VB.)</h2>
+<p>Proje dosyalarına (kaynak kod, README, sonuç belgesi, sunum ve haftalık raporlar) aşağıdaki Google Drive bağlantısından erişilebilir:<br>
+<a href="https://drive.google.com/drive/folders/1XZFE6GSXN0eKXk0DMI9MiC7MbhBkLwUS?usp=sharing">https://drive.google.com/drive/folders/1XZFE6GSXN0eKXk0DMI9MiC7MbhBkLwUS?usp=sharing</a></p>
+
+<h2>KAYNAKLAR</h2>
+<div class="refs">
+<p>[1] Federal Highway Administration. (2008). <i>Traffic signal timing manual</i> (Rapor No. FHWA-HOP-08-024). U.S. Department of Transportation. Bölüm 1: https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter1.htm; Bölüm 5: https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter5.htm (Erişim tarihi: 7 Ekim 2026).</p>
+<p>[8] GlistEngine. (t.y.). <i>GlistEngine</i> [Yazılım deposu]. GitHub. https://github.com/GlistEngine/GlistEngine (Erişim tarihi: 7 Ekim 2026).</p>
+<p>[13] Law, A. M. (2015). <i>Simulation modeling and analysis</i> (5. bs.). McGraw-Hill Education.</p>
+<p>Not: Kaynak numaraları önceki raporlarla tutarlıdır; atıf yapılmayan kaynaklar önceki raporlardadır.</p>
+</div>
+
+</body>
+</html>

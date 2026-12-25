@@ -1,0 +1,18 @@
+training: neighbour info 0, switch cost 1.0, 900 episodes, 2398 states, epsilon 0.050, last 90 episodes mean wait 29.80 s
+
+tek-sabah-test (30 tekrar)
+  Sabit zamanli 20/20 sn   bekleme  43.35 (ss  4.32, GA 1.61)  yolculuk  55.43 (ss  4.46)  biten 30/30  carpisma 0
+  Webster                  bekleme  42.53 (ss  5.54, GA 2.07)  yolculuk  54.37 (ss  5.58)  biten 30/30  carpisma 0  t(sabit)  -1.08
+  Q-learning               bekleme  56.23 (ss 10.14, GA 3.79)  yolculuk  68.76 (ss 10.43)  biten 30/30  carpisma 0  t(sabit)   9.32**  t(Webster)   9.23**
+koridor-sabah-test (30 tekrar)
+  Sabit zamanli 20/20 sn   bekleme  63.70 (ss  6.97, GA 2.60)  yolculuk  80.70 (ss  6.84)  biten 30/30  carpisma 0
+  Webster                  bekleme  43.81 (ss  7.31, GA 2.73)  yolculuk  60.52 (ss  7.53)  biten 30/30  carpisma 0  t(sabit) -20.33**
+  Q-learning               bekleme  45.51 (ss  8.36, GA 3.12)  yolculuk  62.81 (ss  8.64)  biten 30/30  carpisma 0  t(sabit) -12.31**  t(Webster)   1.07
+izgara-sabah-test (30 tekrar)
+  Sabit zamanli 20/20 sn   bekleme  32.34 (ss  1.51, GA 0.57)  yolculuk  47.61 (ss  1.87)  biten 30/30  carpisma 0
+  Webster                  bekleme  21.97 (ss  1.12, GA 0.42)  yolculuk  36.83 (ss  1.42)  biten 30/30  carpisma 0  t(sabit) -39.45**
+  Q-learning               bekleme  20.35 (ss  1.42, GA 0.53)  yolculuk  34.97 (ss  1.82)  biten 30/30  carpisma 0  t(sabit) -41.99**  t(Webster)  -5.59**
+kasaba-sabah-test (30 tekrar)
+  Sabit zamanli 20/20 sn   bekleme  28.11 (ss  8.84, GA 3.30)  yolculuk  44.99 (ss  9.34)  biten 22/30  carpisma 0
+  Webster                  bekleme  22.05 (ss  6.55, GA 2.45)  yolculuk  38.71 (ss  7.26)  biten 26/30  carpisma 0  t(sabit)  -4.13**
+  Q-learning               bekleme  20.75 (ss  3.88, GA 1.45)  yolculuk  37.36 (ss  4.45)  biten 25/30  carpisma 0  t(sabit)  -4.39**  t(Webster)  -1.14

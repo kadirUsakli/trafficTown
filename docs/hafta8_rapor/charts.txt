@@ -1,0 +1,2 @@
+d3.png|Şekil 4. Çok kavşaklı deney: ortalama bekleme ve kavşak tıkanma süresi (30 tekrar)
+dqn.png|Şekil 5. Dört kontrolcünün test senaryolarında ortalama beklemesi (30 tekrar, hata çubukları %95 güven aralığı)

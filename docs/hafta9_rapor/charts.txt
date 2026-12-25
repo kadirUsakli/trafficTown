@@ -1,0 +1,1 @@
+dqn.png|Şekil 3. Dört kontrolcünün test senaryolarında ortalama beklemesi (30 tekrar, hata çubukları %95 güven aralığı; * kasaba haritası eğitimde kullanılmadı)

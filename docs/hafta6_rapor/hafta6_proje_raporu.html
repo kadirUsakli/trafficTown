@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Hafta 6 Proje Raporu - 33. Ekip</title>
+<style>
+@page { size: A4; margin: 16mm 17mm 16mm 17mm; @bottom-center { content: counter(page); font: 8pt Arial, sans-serif; } }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 9pt; line-height: 1.32; color: #000; margin: 0; }
+h1.form { font-size: 9.5pt; font-weight: bold; margin: 26pt 0 10pt 0; }
+h2.part { font-size: 9pt; font-weight: bold; margin: 12pt 0 3pt 0; }
+table { border-collapse: collapse; width: calc(100% - 1.5pt); }
+td, th { border: 0.75pt solid #000; padding: 2.5pt 5pt; vertical-align: top; font-size: 8.6pt; text-align: left; }
+th { font-weight: bold; background: #ececec; }
+table.info td { height: 17pt; }
+table.info td:first-child { font-weight: bold; width: 50%; }
+table.check td:nth-child(2), table.check td:nth-child(3), table.check th:nth-child(2), table.check th:nth-child(3) { width: 30pt; text-align: center; }
+.center { text-align: center; }
+.uni { text-align: center; font-weight: bold; font-size: 9pt; line-height: 1.25; margin: 16pt 0 14pt 0; }
+h2 { font-size: 9.5pt; font-weight: bold; margin: 14pt 0 6pt 0; }
+h3 { font-size: 9pt; font-weight: bold; margin: 10pt 0 4pt 0; }
+p { margin: 0 0 5pt 0; text-align: justify; }
+.block { padding-left: 10pt; }
+.block p { margin-bottom: 5pt; }
+ul { margin: 2pt 0 5pt 0; padding-left: 26pt; }
+li { margin-bottom: 2.5pt; text-align: justify; }
+.small { font-size: 8pt; }
+.caption { font-size: 8pt; text-align: center; margin: 3pt 0 9pt 0; break-before: avoid; }
+table.data td, table.data th { font-size: 8.2pt; padding: 2pt 4pt; }
+table.data td.num, table.data th.num { text-align: right; }
+.refs p { padding-left: 24pt; text-indent: -24pt; text-align: left; margin-bottom: 3pt; font-size: 8.4pt; }
+a { color: #1155cc; }
+.avoid { break-inside: avoid; }
+figure { margin: 6pt 0 0 0; text-align: center; break-inside: avoid; }
+figure img { box-sizing: border-box; width: calc(100% - 1.5pt); border: 0.75pt solid #999; }
+tr { break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<h1 class="form">TAKIM KAPTANI GERİ BİLDİRİM FORMU</h1>
+
+<h2 class="part">Bölüm 1 - Takım Bilgileri</h2>
+<table class="info">
+<tr><td>Ekip Adı:</td><td>33. Ekip</td></tr>
+<tr><td>Takım Kaptanı:</td><td>Hasan Cem Eren</td></tr>
+<tr><td>Ekip Üyeleri:</td><td>Abdulkadir Uşakli<br>Hasan Cem Eren<br>Semih Arda Pirlioğlu</td></tr>
+<tr><td>Proje Başlığı:</td><td>Simülasyonda araç yoğunluğuna göre trafik ışığı sürelerinin ayarlanması</td></tr>
+</table>
+
+<h2 class="part">Bölüm 2 - Ekip içi Çalışma Süreci</h2>
+<table class="check">
+<tr><th>Kriter</th><th>√</th><th>X</th></tr>
+<tr><td>Ekip içi iletişim düzenliydi</td><td>√</td><td></td></tr>
+<tr><td>Görev dağılımı netti</td><td>√</td><td></td></tr>
+<tr><td>Tüm üyeler sürece aktif katıldı</td><td>√</td><td></td></tr>
+<tr><td>Toplantılar planlandığı şekilde yapıldı</td><td>√</td><td></td></tr>
+<tr><td>Zaman yönetimi yeterliydi</td><td>√</td><td></td></tr>
+<tr><td>Ekip içi anlaşmazlıklar uygun şekilde çözüldü</td><td>√</td><td></td></tr>
+</table>
+
+<h2 class="part">Bölüm 3 - Projenin İlerleme Durumu</h2>
+<table class="check">
+<tr><th>Kriter</th><th>√</th><th>X</th></tr>
+<tr><td>Problem tanımı netleşti</td><td>√</td><td></td></tr>
+<tr><td>İş paketleri tanımlandı</td><td>√</td><td></td></tr>
+<tr><td>Sorumlular belirlendi</td><td>√</td><td></td></tr>
+<tr><td>Proje başlangıç çıktıları oluşturuldu</td><td>√</td><td></td></tr>
+<tr><td>Haftalık kilometre taşları karşılandı (M6: yeni kod düzeni, geri sarma ve oynatma, demo haritaları, düzeltilmiş ölçümler)</td><td>√</td><td></td></tr>
+<tr><td>Her görevin “bitti sayılır” ölçütü denenerek doğrulandı</td><td>√</td><td></td></tr>
+</table>
+
+<div class="uni">T.C.<br>FIRAT ÜNİVERSİTESİ<br>MÜHENDİSLİK FAKÜLTESİ<br>BİLGİSAYAR MÜHENDİSLİĞİ<br>BİLGİSAYAR MÜHENDİSLİĞİ TASARIM DERSİ PROJESİ KAPSAMINDA<br>TAKIM ÇALIŞMASI PROJESİ</div>
+
+<h2>1. GİRİŞ</h2>
+<p>Geleneksel trafik ışığı sistemlerinde çevrim süresi, faz planı ve faz süreleri önceden belirlenmiş ve sabittir [1]; bu nedenle anlık değişen trafik yoğunluğuna uyum sağlayamazlar. Bu proje; kullanıcının ızgara üzerine kendi yol, kavşak ve trafik ışığı düzenini yerleştirebildiği, GlistEngine [8] ile geliştirilen ve 3B modellerle izometrik bir bakış açısı sunan bir masaüstü simülasyonu ve bu simülasyonda araç yoğunluğuna göre ışık sürelerini belirleyen kontrolcüleri konu almaktadır. Öğrenen (Q-learning) kontrolcünün başarımı, sabit zamanlı ve kural tabanlı kontrolle karşılaştırılacaktır.</p>
+
+<h3>Hafta 6 İlerleme Özeti</h3>
+<p>Proje takvimi ders programına uyacak şekilde 8 haftaya uzatıldı; kalan işler 6., 7. ve 8. haftalara dağıtıldı, 9. hafta final sunumudur (Tablo 4). Bu hafta yapılanlar:</p>
+<ul>
+<li><b>5. haftadaki ölçümlerin düzeltilmesi:</b> 5. hafta raporunda Tablo 4'te verilen karşılaştırma değerlerinin bu hafta yapılan tekrar ölçümle doğrulanamadığı, yani hatalı olduğu görüldü. Ölçüm süreci düzeltildi: eğitim ve test senaryoları ayrı bir dosyada tanımlandı, bütün koşular tek bir deney programıyla otomatik olarak koşturulup sonuçlar dosyaya yazıldı ve değerler bu şekilde yeniden ölçüldü. Düzeltilmiş değerler Bölüm 4'tedir. Aynı kontrolde, 5. hafta raporunda tamamlandı olarak bildirilen çok iş parçacıklı eğitim (C10), SQLite ile geçmiş kayıtlar (U5), CSV dışa aktarma (O1), ısı haritası (O2), derin Q-ağı (O3) ve harita arka planı (U6) görevlerinin ortak projede çalışır durumda olmadığı görüldü; bu görevler 7. ve 8. haftaların takvimine alındı (Tablo 4).</li>
+<li><b>Kod düzeni yenilendi:</b> Kaynak kod GlistEngine'in örnek oyun projelerindeki düzene geçirildi. Her ekran ayrı bir sınıf oldu (ana menü, yeni simülasyon, editör, simülasyon), ortak kaynaklar uygulama sınıfında toplandı. Simülasyon ve kontrolcü kodu motordan bağımsız kalmaya devam ediyor.</li>
+<li><b>Geri sarma ve oynatma kontrolleri:</b> Simülasyon ekranına geri sarma, duraklatma, tek adım, yavaşlatma, hızlandırma ve sona atlama düğmeleri eklendi.</li>
+<li><b>Demo haritaları:</b> Tek dört kollu kavşak, üç kavşaklı koridor, 3×3 ızgara ve kasaba haritaları ana menüden tek tıkla açılıyor.</li>
+</ul>
+
+<h3>1.1. Amaç ve Hedefler</h3>
+<p><b>Projenin temel amacı</b> değişmemiştir: kullanıcının ızgara üzerinde oluşturduğu yol ağında, kavşaklardaki anlık araç yoğunluğuna göre trafik ışığı sürelerini ayarlayan ve simülasyon verileriyle arka planda eğitilebilen bir kontrolcü geliştirmek; başarımını sabit zamanlı kontrolle karşılaştırmak. Hedeflerin bu haftaki durumu Tablo 1'de verilmiştir.</p>
+<table>
+<tr><th style="width:22pt">No</th><th>Hedef (Hafta 2 raporundaki tanım)</th><th>Hafta 6 sonundaki durum</th></tr>
+<tr><td>1</td><td>İzometrik simülasyon ortamı: yol, kavşak ve ışık yerleştirme; her aracın başlangıç ve hedefi; tüm araçlar varınca bitiş</td><td><b>Tamam.</b> Dört demo haritası ana menüden açılıyor.</td></tr>
+<tr><td>2</td><td>Oynatma ve hızlandırma kontrolleri; zaman kalırsa geri sarma</td><td><b>Tamam.</b> Geri sarma, duraklatma, tek adım, hız ve sona atlama düğmeleri ve tuşları çalışıyor.</td></tr>
+<tr><td>3</td><td>Kuyruk verisinden ışık fazlarını yöneten pekiştirmeli öğrenme kontrolcüsü; Train tuşu</td><td><b>Kısmen:</b> Kontrolcü eğitim senaryolarıyla eğitiliyor. Arka planda çok iş parçacıklı eğitim ve Train tuşu 7. haftada (C10, U2).</td></tr>
+<tr><td>4</td><td>Sonuç sayfasında yolculuk/bekleme süresi, kuyruk ve varan araç gibi ölçütler</td><td><b>Tamam.</b> Geçmiş kayıtlar (SQLite) 7. haftada (U5).</td></tr>
+<tr><td>5</td><td>Öğrenen kontrolcüyü sabit zamanlı ve kural tabanlı kontrolle karşılaştırmak</td><td><b>Ölçüm düzeltildi:</b> 4 test senaryosunda 30'ar tekrarlı karşılaştırma yapıldı (Tablo 5). Uygulama içi karşılaştırma modu 7. haftada (D1).</td></tr>
+</table>
+<p class="caption">Tablo 1. Proje hedeflerinin hafta sonundaki durumu</p>
+
+<h2>2. YÖNTEM VE BU HAFTA YAPILANLAR</h2>
+<p>Hafta 2 raporunda anlatılan yöntem uygulanmaya devam etti. Parantez içindeki kodlar iş planındaki görev numaralarıdır.</p>
+<div class="block">
+<p><b>Kod düzeninin yenilenmesi:</b> Önceki haftalarda tüm arayüz tek bir sınıfın içinde, ekranlar ise bir durum değişkeniyle ayrılıyordu. Bu hafta kaynak kod GlistEngine'in oyun projelerinde kullanılan düzene geçirildi: her ekran kendi sınıfında yazıldı (<i>MenuCanvas</i>, <i>NewSimCanvas</i>, <i>EditorCanvas</i>, <i>SimulationCanvas</i>) ve ekranlar arasında motorun ekran değiştirme işleviyle geçiliyor. Fontlar, 3B sahne, kamera, yol ağı ve kontrolcüler uygulama sınıfında (<i>gApp</i>) bir kez yükleniyor ve bütün ekranlar bunları ortak kullanıyor. Esc menüsü ve panel çizimi ayrı küçük sınıflara (<i>EscMenu</i>, <i>Hud</i>) taşındı. Kaynak dosyalar tek bir <i>src</i> klasöründe, her sınıf kendi dosyasında; proje sınıflarının adları motor sınıflarıyla karışmasın diye “g” öneki kaldırıldı. Simülasyon ve kontrolcü sınıfları motordan bağımsız kaldı; test programı bunları motor olmadan derlemeye devam ediyor.</p>
+<p><b>Anlık görüntü ve geri sarma (S8):</b> Simülasyon belirlenimci olduğu için (aynı tohum, aynı sonuç) geri sarma, koşuyu aynı tohumla başa alıp hedef saniyeye kadar çizimsiz yeniden koşturarak yapılıyor. Böylece her adımın kopyasını bellekte tutmak ve kontrolcülerin iç durumunu ayrıca saklamak gerekmiyor; geri sarılan koşu, sarılmayan koşuyla birebir aynı devam ediyor. 150. saniyeden 10 saniye geri sarma yaklaşık 2–3 ms sürüyor.</p>
+<p><b>Oynatma kontrolleri ve saat (U1):</b> Simülasyon ekranının altına “10 sn geri”, “Duraklat/Oynat”, “Tek adım”, “Yavaşlat”, “Hızlandır” ve “Sona atla” düğmeleri eklendi; aynı işler klavyeden de yapılabiliyor (sol ok, boşluk, sağ ok, yukarı/aşağı ok, End). Sanal saat (SS:DD:ss), geçen süre ve hız bilgi panelinde gösteriliyor (Şekil 2).</p>
+<p><b>Demo haritaları (D4):</b> Ana menüdeki “Demo haritaları” bölümünden dört hazır harita tek tıkla açılıyor: tek dört kollu kavşak (9×9, 1 ışık), üç kavşaklı koridor (17×9, 3 ışık), 3×3 ızgara (13×13, 9 ışık) ve önceki haftalardan gelen kasaba haritası (16×16, 4 ışıklı ve 1 ışıksız kavşak). Her harita sabah piki profili, 08:00 başlangıcı, 5 dakika süre ve 1 numaralı tohumla açılıyor (Şekil 1).</p>
+<p><b>Eğitim ve test senaryo kümeleri (C9):</b> Senaryolar (harita, talep profili, başlangıç saati, süre, tohum aralığı ve küme) <i>scenarios.json</i> dosyasında tanımlandı. Eğitim kümesi tek kavşak, koridor ve 3×3 ızgara haritalarında sabah, akşam ve düz profillerle 101–200 tohumlarını; test kümesi aynı haritalarda ve kasaba haritasında sabah profiliyle 1–30 tohumlarını kullanıyor. Kasaba haritası eğitimde hiç kullanılmıyor; bu sayede modelin görmediği bir haritadaki başarımı da ölçülüyor. Eğitim fonksiyonu test etiketli bir senaryo verildiğinde eğitimi başlatmadan reddediyor.</p>
+<p><b>Ölçümlerin düzeltilmesi (D2):</b> Bütün karşılaştırma koşuları tek bir deney programı (<i>tests/experiments.cpp</i>) ile otomatik yapılıyor. Program Q-learning kontrolcüsünü eğitim kümesindeki 900 koşuda eğitiyor, modeli kaydediyor, ardından üç kontrolcüyü test kümesindeki her senaryoda aynı 30 tohumla koşturuyor. Her kontrolcü için ortalama, standart sapma ve %95 güven aralığı; Q-learning ve Webster için sabit zamanlıya, Q-learning için ayrıca Webster'a karşı eşleştirilmiş t-testi [13] hesaplanıp sonuçlar CSV dosyasına yazılıyor. Böylece rapordaki her değer aynı programla tekrar üretilebiliyor.</p>
+</div>
+
+<div style="display:flex; gap:8pt; break-inside:avoid; margin-top:6pt"><div style="flex:1"><img src="ekran_menu.png" style="width:100%; border:0.75pt solid #999"><p class="caption">Şekil 1. Ana menü: yeni simülasyon, demo haritaları ve çıkış</p></div><div style="flex:1"><img src="ekran_simulasyon.png" style="width:100%; border:0.75pt solid #999"><p class="caption">Şekil 2. Simülasyon ekranı: 3×3 ızgara demo haritası, altta oynatma düğmeleri, sağ üstte anlık ölçütler</p></div></div>
+
+
+<h3>2.1. Görevlerin Doğrulanması</h3>
+<p>Her görevin “bitti sayılır” ölçütü test programıyla denendi; test programındaki 61 kontrolün tamamı geçti (Tablo 2). Ana menü, editör ve simülasyon ekranları uygulamada açılıp denendi (Şekil 1, Şekil 2).</p>
+<table>
+<tr><th style="width:30pt">Görev</th><th style="width:38%">Bitti sayılma ölçütü</th><th>Sonuç</th></tr>
+<tr><td>S8</td><td>Geri sarıp devam eden koşu, sarmayan koşuyla aynı sonucu veriyor</td><td>Sağlandı: kasaba haritasında 150. saniyede 60 sn geri sarılan koşu sona kadar devam ettirildi; ortalama bekleme (18,7589 sn), varan araç (197) ve diğer ölçütler sarılmayan koşuyla birebir aynı çıktı</td></tr>
+<tr><td>U1</td><td>Hızlandırma ve geri sarma çalışıyor, saat ekranda doğru ilerliyor</td><td><!--U1-->Geri sarma ve sona atlama test programında doğrulandı; 0,25x–32x arası hız, tek adım, 10 sn geri sarma ve sona atlama için düğmeler ve tuşlar eklendi</td></tr>
+<tr><td>D4</td><td>Sunumda her harita tek tıkla yükleniyor</td><td>Sağlandı: dört harita tek çağrıyla kuruluyor; dördü de yol ağı denetiminden geçti ve sabit zamanlı kontrolle 200'er araç hedefe ulaştı; ana menüde her harita için bir düğme var</td></tr>
+<tr><td>C9</td><td>Test etiketli senaryo eğitime verilince reddediliyor</td><td>Sağlandı: test senaryosu verildiğinde eğitim hiç başlamadı ve “test senaryosu eğitimde kullanılamaz” hatası döndü; eğitim ve test tohumlarının çakışmadığı da denetlendi</td></tr>
+<tr><td>D2</td><td>Tüm kontrolcüler için ölçüt tablosu ve öğrenme eğrisi hazır</td><td>Sağlandı: 4 test senaryosunda 30'ar tekrar, ortalama, standart sapma, %95 güven aralığı ve eşleştirilmiş t-testi hesaplandı (Tablo 5, Şekil 3); 900 bölümlük öğrenme eğrisi çıkarıldı (Şekil 4)</td></tr>
+</table>
+<p class="caption">Tablo 2. Görevlerin bitti sayılma ölçütleri ve sonuçları</p>
+
+<h2>3. PROJE YÖNETİMİ</h2>
+<h3>3.1. Takım Üyeleri Tanımı</h3>
+<table>
+<tr><th class="center" style="width:40pt">Üye No</th><th class="center">Numara</th><th class="center">Adı Soyadı</th><th class="center">Görevi</th></tr>
+<tr><td class="center">1</td><td class="center">230260079</td><td class="center">Abdulkadir Uşakli</td><td class="center">Arayüz ve Veri Katmanı Geliştiricisi</td></tr>
+<tr><td class="center">2</td><td class="center">230260078</td><td class="center">Hasan Cem Eren</td><td class="center">Takım Kaptanı (Hafta 6) / Simülasyon Tasarımcısı ve Geliştiricisi</td></tr>
+<tr><td class="center">3</td><td class="center">240260172</td><td class="center">Semih Arda Pirlioğlu</td><td class="center">Kontrolcü ve Eğitim Geliştiricisi / Test Sorumlusu</td></tr>
+</table>
+
+<h3>3.2. Görev Dağılımı ve Bu Haftaki Durum</h3>
+<p>Görev dağılımı ve iş paketleri (İP) Hafta 2 raporundaki tanımlarla aynıdır. Bu hafta kapanan görevler Tablo 3'te gösterilmiştir.</p>
+<table>
+<tr><th style="width:80pt">Sorumlu</th><th style="width:48pt">İP</th><th>Bu hafta tamamlanan görevler</th><th style="width:60pt">Durum</th></tr>
+<tr><td>Hasan Cem Eren</td><td>İP 2, İP 3</td><td>Kod düzeninin yenilenmesi; S8 anlık görüntü ve geri sarma; D4 demo haritaları (ortak)</td><td>Tamamlandı</td></tr>
+<tr><td>Abdulkadir Uşakli</td><td>İP 3, İP 5</td><td>Arayüzün ekran sınıflarına bölünmesi (ana menü, yeni simülasyon, editör, Esc menüsü); U1 oynatma kontrolleri ve saat; D4 demo haritaları menüsü (ortak)</td><td>Tamamlandı</td></tr>
+<tr><td>Semih Arda Pirlioğlu</td><td>İP 4, İP 6</td><td>C9 eğitim ve test senaryo kümeleri; D2 ölçümlerin düzeltilmesi ve istatistiksel karşılaştırma (deney programı)</td><td>Tamamlandı</td></tr>
+<tr><td>Tüm Takım</td><td>İP 1, İP 6, İP 7</td><td>8 haftalık takvimin güncellenmesi, haftalık entegrasyon kontrolü ve haftalık rapor</td><td>Tamamlandı</td></tr>
+</table>
+<p class="caption">Tablo 3. Üyelere göre bu hafta tamamlanan görevler</p>
+
+<h3>3.3. Güncellenmiş Takvim</h3>
+<p>Kalan görevler 7. ve 8. haftalara dağıtıldı (Tablo 4). Görev numaraları iş planındakilerle aynıdır.</p>
+<table>
+<tr><th style="width:48pt">Hafta</th><th>Hasan Cem Eren</th><th>Semih Arda Pirlioğlu</th><th>Abdulkadir Uşakli</th></tr>
+<tr><td>7. hafta</td><td>D1 karşılaştırma modu</td><td>C8 komşu kavşak bilgisi; C10 çok iş parçacıklı eğitim</td><td>U2 sonuç paneli ve Train tuşu; U5 SQLite ile geçmiş kayıtlar; O1 CSV dışa aktarma</td></tr>
+<tr><td>8. hafta</td><td>S9 T kavşağı ve yaya geçidi ışığı; O2 ısı haritası</td><td>D3 çok kavşaklı deney; D5 sonuç belgesi; O3 derin Q-ağı (isteğe bağlı)</td><td>U6 harita arka planı ve ölçek aracı; D6 sunum slaytları ve README</td></tr>
+<tr><td>9. hafta</td><td colspan="3">Final sunumu (tüm takım)</td></tr>
+</table>
+<p class="caption">Tablo 4. 7. ve 8. haftaların görev dağılımı</p>
+
+<h2>4. SONUÇLAR VE DEĞERLENDİRME</h2>
+<p><b>Teorik altyapı</b> önceki raporlardakiyle aynıdır (Q-learning [10], [11], Little yasası [14], IDM araç takip modeli [15], Webster formülü [16], sinyal zamanlaması [1]).</p>
+<p><b>Düzeltilmiş karşılaştırma:</b> Q-learning kontrolcüsü eğitim kümesindeki 900 koşuda eğitildi (keşif oranı ε sonunda 0,05; 1.811 durum öğrenildi). Ardından öğrenme kapatılarak üç kontrolcü, eğitimde kullanılmayan 1–30 tohumlarıyla her test senaryosunda koşturuldu. Senaryolar 08:00'de başlayan 5 dakikalık sabah pikidir; değerler 30 tekrarın ortalamasıdır, parantez içinde standart sapma verilmiştir (Tablo 5, Şekil 3).</p>
+<table class="data">
+<tr><th>Senaryo</th><th>Kontrolcü</th><th class="num">Ort. bekleme (sn)</th><th class="num">Ort. yolculuk (sn)</th><th class="num">Tamamlanan koşu</th><th class="num">Çarpışma</th></tr>
+<tr><td rowspan="3">Tek kavşak</td><td>Sabit zamanlı 20/20 sn</td><td class="num">43,3 (4,3)</td><td class="num">55,4 (4,5)</td><td class="num">30 / 30</td><td class="num">0</td></tr>
+<tr><td>Webster</td><td class="num">42,5 (5,5)</td><td class="num">54,4 (5,6)</td><td class="num">30 / 30</td><td class="num">0</td></tr>
+<tr><td>Q-learning</td><td class="num">73,9 (10,2)</td><td class="num">86,8 (10,4)</td><td class="num">30 / 30</td><td class="num">0</td></tr>
+<tr><td rowspan="3">Koridor (3 kavşak)</td><td>Sabit zamanlı 20/20 sn</td><td class="num">63,7 (7,0)</td><td class="num">80,7 (6,8)</td><td class="num">30 / 30</td><td class="num">0</td></tr>
+<tr><td>Webster</td><td class="num">43,8 (7,3)</td><td class="num">60,5 (7,5)</td><td class="num">30 / 30</td><td class="num">0</td></tr>
+<tr><td>Q-learning</td><td class="num">55,3 (9,3)</td><td class="num">73,2 (9,5)</td><td class="num">30 / 30</td><td class="num">0</td></tr>
+<tr><td rowspan="3">3×3 ızgara (9 kavşak)</td><td>Sabit zamanlı 20/20 sn</td><td class="num">32,3 (1,5)</td><td class="num">47,6 (1,9)</td><td class="num">30 / 30</td><td class="num">0</td></tr>
+<tr><td>Webster</td><td class="num">22,0 (1,1)</td><td class="num">36,8 (1,4)</td><td class="num">30 / 30</td><td class="num">0</td></tr>
+<tr><td>Q-learning</td><td class="num">14,1 (0,8)</td><td class="num">28,6 (1,2)</td><td class="num">30 / 30</td><td class="num">0</td></tr>
+<tr><td rowspan="3">Kasaba (5 kavşak)*</td><td>Sabit zamanlı 20/20 sn</td><td class="num">28,1 (8,8)</td><td class="num">45,0 (9,3)</td><td class="num">22 / 30</td><td class="num">0</td></tr>
+<tr><td>Webster</td><td class="num">22,1 (6,6)</td><td class="num">38,7 (7,3)</td><td class="num">26 / 30</td><td class="num">0</td></tr>
+<tr><td>Q-learning</td><td class="num">22,5 (8,5)</td><td class="num">39,6 (9,5)</td><td class="num">26 / 30</td><td class="num">0</td></tr>
+
+</table>
+<p class="caption">Tablo 5. Düzeltilmiş karşılaştırma: test senaryoları, 30 tekrar ortalaması (* kasaba haritası eğitimde kullanılmadı)</p>
+
+<figure><img src="bekleme.png"></figure>
+<p class="caption">Şekil 3. Test senaryolarında ortalama bekleme süresi (30 tekrar ortalaması, hata çubukları %95 güven aralığı; * kasaba haritası eğitimde kullanılmadı)</p>
+<figure><img src="ogrenme_egrisi.png"></figure>
+<p class="caption">Şekil 4. Q-learning öğrenme eğrisi: 900 eğitim bölümünde bölüm başına ortalama bekleme (bölümler üç harita ve üç talep profili arasında sırayla değişir)</p>
+
+
+<p><b>Değerlendirme:</b> Sonuç haritaya göre değişiyor. <b>3×3 ızgarada</b> Q-learning ortalama beklemeyi sabit zamanlı kontrole göre %56, Webster'a göre %36 azalttı; fark iki karşılaştırmada da anlamlıdır (eşleştirilmiş t-testi, p &lt; 0,01). <b>Kasaba haritasında</b>, yani eğitimde hiç görülmemiş haritada, Q-learning sabit zamanlıdan %20 daha az bekletti (p &lt; 0,01) ve Webster'la aynı düzeyde kaldı (fark anlamlı değil). <b>Koridorda</b> Q-learning sabit zamanlıdan iyi (%13, p &lt; 0,01), ancak Webster'ın gerisindedir. <b>Tek kavşakta</b> ise Q-learning açıkça kötüdür: ortalama bekleme sabit zamanlı ve Webster kontrolde ~43 sn iken Q-learning'de 73,9 sn'dir. Üç kontrolcünün hiçbirinde çarpışma veya çakışan yeşil görülmedi. Kasaba haritasındaki tamamlanamayan koşular (sabit zamanlıda 8, diğerlerinde 4) kavşakların birbirini kilitlemesinden kaynaklanıyor; S7 ile bu durum fark edilip koşu “tamamlanamadı” olarak sonlanıyor.</p>
+<p><b>Karşılaşılan sorunlar:</b></p>
+<ul>
+<li>5. hafta raporundaki karşılaştırma değerleri bu hafta tekrar ölçülerek düzeltildi. Düzeltilmiş ölçümde Q-learning her senaryoda en iyi sonucu vermiyor; sonuçlar olduğu gibi raporlandı.</li>
+<li>5. hafta raporunda tamamlandı olarak gösterilen C10, U5, O1, O2, O3 ve U6 görevleri ortak projede çalışır durumda bulunmadı. Bundan sonra bir görev ancak ortak projede derlenip “bitti sayılır” ölçütü denendikten sonra raporda tamamlandı olarak gösterilecek.</li>
+<li>Tek kavşaktaki kötü sonucun nedeni incelendi: Q-learning fazı ortalama 10,1 sn'de bir değiştiriyor (sabit zamanlıda 24,0 sn, Webster'da 26,6 sn). Her faz geçişinde 3 sn sarı ve 1 sn tam kırmızı süresi kaybedildiği için, bütün trafiğin tek ışıktan geçtiği yoğun kavşakta bu sık geçişler kapasiteyi düşürüyor; bu senaryoda kolların %33'ünde kuyruk 6 aracın üzerinde. 7. haftada komşu kavşak bilgisi (C8) eklenirken ödüle faz geçişi maliyeti eklenmesi denenecek.</li>
+<li>Geri sarma ilk olarak her adımın kopyasını saklayarak tasarlanmıştı; kontrolcülerin iç durumunu da saklamak gerektiği için bunun yerine belirlenimci yeniden koşu yöntemi seçildi.</li>
+</ul>
+<p><b>Gelecek hafta (7. hafta, M7):</b> karşılaştırma modu (D1); komşu kavşak bilgisi (C8) ve çok iş parçacıklı eğitim (C10); sonuç paneli ve Train tuşu (U2), SQLite ile geçmiş kayıtlar (U5) ve CSV dışa aktarma (O1).</p>
+
+<h2>5. PROJE DOSYALARININ BULUNDUĞU LİNK(DRIVE, GITHUP VB.)</h2>
+<p>Proje dosyalarına aşağıdaki Google Drive bağlantısından erişilebilir:<br>
+<a href="https://drive.google.com/drive/folders/1XZFE6GSXN0eKXk0DMI9MiC7MbhBkLwUS?usp=sharing">https://drive.google.com/drive/folders/1XZFE6GSXN0eKXk0DMI9MiC7MbhBkLwUS?usp=sharing</a></p>
+
+<h2>KAYNAKLAR</h2>
+<div class="refs">
+<p>[1] Federal Highway Administration. (2008). <i>Traffic signal timing manual</i> (Rapor No. FHWA-HOP-08-024). U.S. Department of Transportation. Bölüm 1: https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter1.htm; Bölüm 5: https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter5.htm (Erişim tarihi: 7 Ekim 2026).</p>
+<p>[8] GlistEngine. (t.y.). <i>GlistEngine</i> [Yazılım deposu]. GitHub. https://github.com/GlistEngine/GlistEngine (Erişim tarihi: 7 Ekim 2026).</p>
+<p>[10] Sutton, R. S., &amp; Barto, A. G. (2018). <i>Reinforcement learning: An introduction</i> (2. bs.). MIT Press. http://incompleteideas.net/book/the-book-2nd.html</p>
+<p>[11] Watkins, C. J. C. H., &amp; Dayan, P. (1992). Q-learning. <i>Machine Learning, 8</i>, 279–292. https://doi.org/10.1007/BF00992698</p>
+<p>[13] Law, A. M. (2015). <i>Simulation modeling and analysis</i> (5. bs.). McGraw-Hill Education.</p>
+<p>[14] Little, J. D. C. (1961). A proof for the queuing formula: L = λW. <i>Operations Research, 9</i>(3), 383–387. https://doi.org/10.1287/opre.9.3.383</p>
+<p>[15] Treiber, M., Hennecke, A., &amp; Helbing, D. (2000). Congested traffic states in empirical observations and microscopic simulations. <i>Physical Review E, 62</i>(2), 1805–1824. https://doi.org/10.1103/PhysRevE.62.1805</p>
+<p>[16] Webster, F. V. (1958). <i>Traffic signal settings</i> (Road Research Technical Paper No. 39). Her Majesty's Stationery Office.</p>
+<p>Not: Kaynak numaraları önceki raporlarla tutarlıdır; atıf yapılmayan [2]–[7], [9] ve [12] önceki raporlardadır.</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+# uye|dal|commit mesajı|dosyalar (boşlukla ayrılmış, depo köküne göre)
+# Bu dosya docs/KATKI_VE_GOREV_DAGILIMI.md ile aynı dağılımı içerir; docs/katki_yukle.sh okur.
+hasan|hasan/s1-s3-izgara-ve-yol-agi|Hafta 1: S1-S3 ızgara veri modeli, tohumlu RNG, yol ağı grafiği ve rota|src/RoadNetwork.h src/RoadNetwork.cpp src/RandomGenerator.h
+hasan|hasan/s4-s10-simulasyon-cekirdegi|Hafta 2-8: S4-S10 araç modeli, sinyal ve güvenlik katmanı, tıkanma, hızlı koşu, geri sarma, yaya geçidi, ısı haritası|src/TrafficSimulation.h src/TrafficSimulation.cpp src/TrafficScenario.h src/TrafficScenario.cpp
+hasan|hasan/e5-o2-sahne-canlandirma|Hafta 3 ve 8: E5 araç ve ışık canlandırma, O2 ısı haritası katmanı|src/SceneRenderer.h src/SceneRenderer.cpp
+hasan|hasan/d1-karsilastirma-modu|Hafta 7: D1 karşılaştırma modu|src/ComparisonManager.h src/ComparisonManager.cpp src/CompareCanvas.h src/CompareCanvas.cpp
+abdulkadir|abdulkadir/c1-c5-kontrolculer|Hafta 1-2: C1-C5 talep profilleri, Q tablosu, kontrolcü arayüzü, sabit zamanlı ve Webster kontrolcüsü|src/DemandProfile.h src/DemandProfile.cpp src/QTable.h src/QTable.cpp src/TrafficController.h src/TrafficController.cpp src/FixedTimeController.h src/FixedTimeController.cpp src/WebsterController.h src/WebsterController.cpp
+abdulkadir|abdulkadir/c6-c8-q-learning|Hafta 3-7: C6-C8 durum kodlayıcı, ödül, Q-learning kontrolcüsü, komşu kavşak bilgisi|src/QLearningController.h src/QLearningController.cpp
+abdulkadir|abdulkadir/c9-c10-egitim|Hafta 6-7: C9 eğitim ve test senaryo kümeleri, C10 çok iş parçacıklı eğitim|src/ScenarioSet.h src/ScenarioSet.cpp src/TrainingManager.h src/TrainingManager.cpp assets/files/scenarios.json assets/files/demand_profiles.json
+abdulkadir|abdulkadir/d2-d3-deneyler|Hafta 6 ve 8: D2 karşılaştırmalı deney ve istatistik, D3 çok kavşaklı deney|src/Statistics.h src/Statistics.cpp tests/experiments.cpp
+abdulkadir|abdulkadir/o3-dqn|Hafta 8: O3 derin Q-ağı (DQN)|src/DqnController.h src/DqnController.cpp assets/files/dqn.json assets/files/qtable.json
+abdulkadir|abdulkadir/d5-sonuc-belgesi|Hafta 8: D5 sonuç belgesi|docs/sonuc_belgesi
+semih|semih/a2-e1-modeller-ve-kamera|Hafta 1: A2 3B modeller ve lisans, E1 izometrik kamera|assets/models LICENSES.md src/IsoCamera.h src/IsoCamera.cpp
+semih|semih/e2-e6-u6-editor|Hafta 2-3 ve 8: E2-E4 ve E6 editör, U6 harita arka planı ve ölçek aracı|src/EditorCanvas.h src/EditorCanvas.cpp src/Hud.h src/Hud.cpp
+semih|semih/u1-u4-ekranlar|Hafta 3-6: U3 ana menü, yeni simülasyon ekranı, U4 Esc menüsü, U1 oynatma kontrolleri|src/MenuCanvas.h src/MenuCanvas.cpp src/NewSimCanvas.h src/NewSimCanvas.cpp src/EscMenu.h src/EscMenu.cpp src/SimulationCanvas.h src/SimulationCanvas.cpp
+semih|semih/u2-u5-o1-veri-katmani|Hafta 7: U2 sonuç paneli ve Train ekranı, U5 SQLite geçmiş kayıtlar, O1 CSV dışa aktarma|src/TrainCanvas.h src/TrainCanvas.cpp src/HistoryManager.h src/HistoryManager.cpp src/HistoryCanvas.h src/HistoryCanvas.cpp src/CsvWriter.h src/CsvWriter.cpp
+semih|semih/d6-readme-sunum|Hafta 8: D6 README ve sunum slaytları|README.md docs/sunum

@@ -1,0 +1,170 @@
+</head>
+<body>
+
+<h1 class="form">TAKIM KAPTANI GERİ BİLDİRİM FORMU</h1>
+
+<h2 class="part">Bölüm 1 - Takım Bilgileri</h2>
+<table class="info">
+<tr><td>Ekip Adı:</td><td>33. Ekip</td></tr>
+<tr><td>Takım Kaptanı:</td><td>Semih Arda Pirlioğlu</td></tr>
+<tr><td>Ekip Üyeleri:</td><td>Abdulkadir Uşakli<br>Hasan Cem Eren<br>Semih Arda Pirlioğlu</td></tr>
+<tr><td>Proje Başlığı:</td><td>Simülasyonda araç yoğunluğuna göre trafik ışığı sürelerinin ayarlanması</td></tr>
+</table>
+
+<h2 class="part">Bölüm 2 - Ekip içi Çalışma Süreci</h2>
+<table class="check">
+<tr><th>Kriter</th><th>√</th><th>X</th></tr>
+<tr><td>Ekip içi iletişim düzenliydi</td><td>√</td><td></td></tr>
+<tr><td>Görev dağılımı netti</td><td>√</td><td></td></tr>
+<tr><td>Tüm üyeler sürece aktif katıldı</td><td>√</td><td></td></tr>
+<tr><td>Toplantılar planlandığı şekilde yapıldı</td><td>√</td><td></td></tr>
+<tr><td>Zaman yönetimi yeterliydi</td><td>√</td><td></td></tr>
+<tr><td>Ekip içi anlaşmazlıklar uygun şekilde çözüldü</td><td>√</td><td></td></tr>
+</table>
+
+<h2 class="part">Bölüm 3 - Projenin İlerleme Durumu</h2>
+<table class="check">
+<tr><th>Kriter</th><th>√</th><th>X</th></tr>
+<tr><td>Problem tanımı netleşti</td><td>√</td><td></td></tr>
+<tr><td>İş paketleri tanımlandı</td><td>√</td><td></td></tr>
+<tr><td>Sorumlular belirlendi</td><td>√</td><td></td></tr>
+<tr><td>Proje başlangıç çıktıları oluşturuldu</td><td>√</td><td></td></tr>
+<tr><td>Haftalık kilometre taşları karşılandı (M8: deneyler tamamlandı, sonuç belgesi ve sunum hazır)</td><td>√</td><td></td></tr>
+<tr><td>Her görevin “bitti sayılır” ölçütü denenerek doğrulandı</td><td>√</td><td></td></tr>
+</table>
+
+<div class="uni">T.C.<br>FIRAT ÜNİVERSİTESİ<br>MÜHENDİSLİK FAKÜLTESİ<br>BİLGİSAYAR MÜHENDİSLİĞİ<br>BİLGİSAYAR MÜHENDİSLİĞİ TASARIM DERSİ PROJESİ KAPSAMINDA<br>TAKIM ÇALIŞMASI PROJESİ</div>
+
+<h2>1. GİRİŞ</h2>
+<p>Geleneksel trafik ışığı sistemlerinde çevrim süresi, faz planı ve faz süreleri önceden belirlenmiş ve sabittir [1]; bu nedenle anlık değişen trafik yoğunluğuna uyum sağlayamazlar. Bu proje; kullanıcının ızgara üzerine kendi yol, kavşak ve trafik ışığı düzenini yerleştirebildiği, GlistEngine [8] ile geliştirilen ve 3B modellerle izometrik bir bakış açısı sunan bir masaüstü simülasyonu ve bu simülasyonda araç yoğunluğuna göre ışık sürelerini belirleyen kontrolcüleri konu almaktadır. Öğrenen (Q-learning) kontrolcünün başarımı, sabit zamanlı ve kural tabanlı kontrolle karşılaştırılmıştır.</p>
+
+<h3>Hafta 8 İlerleme Özeti</h3>
+<p>Bu hafta planın son görevleri bitirildi ve proje final sunumuna hazır hale getirildi:</p>
+<ul>
+<li><b>T kavşağı ve yaya geçidi ışığı:</b> Düz yollara yaya geçidi ışığı konabiliyor. Yayalar geçitte bekliyor ve yaya fazında karşıya geçiyor. T kavşağı ile üç yaya geçidini bir arada gösteren beşinci demo haritası eklendi.</li>
+<li><b>Isı haritası:</b> Simülasyonda M tuşu, araçların beklediği hücreleri yeşilden kırmızıya renklendiriyor.</li>
+<li><b>Harita arka planı ve ölçek aracı:</b> Editöre bir harita görüntüsü yüklenip saydamlığı ayarlanabiliyor. İki nokta seçilip gerçek mesafe girilerek ölçek belirleniyor ve sonra mesafe ölçülebiliyor.</li>
+<li><b>Çok kavşaklı deney ve sonuç belgesi:</b> Komşu kavşak bilgisinin etkisi koridor ve 3×3 ızgarada kavşak tıkanma süresiyle ölçüldü. Yöntem, sonuçlar ve sınırlamalar ayrı bir sonuç belgesinde toplandı.</li>
+<li><b>Derin Q-ağı (DQN):</b> Tablolu Q-learning yerine küçük bir sinir ağı kullanan kontrolcü aynı arayüzle eklendi ve karşılaştırma modunda dördüncü kontrolcü oldu.</li>
+<li><b>Sunum ve README:</b> Final sunumunun slaytları hazırlandı ve README derleme, çalıştırma ve kullanım bilgileriyle son haline getirildi.</li>
+</ul>
+
+<h3>1.1. Amaç ve Hedefler</h3>
+<p><b>Projenin temel amacı</b> değişmemiştir. Hedeflerin bu haftaki durumu Tablo 1'de verilmiştir.</p>
+<table>
+<tr><th style="width:22pt">No</th><th>Hedef (Hafta 2 raporundaki tanım)</th><th>Hafta 8 sonundaki durum</th></tr>
+<tr><td>1</td><td>İzometrik simülasyon ortamı: yol, kavşak ve ışık yerleştirme; her aracın başlangıç ve hedefi; tüm araçlar varınca bitiş</td><td><b>Tamam.</b> T kavşağı ve yaya geçidi ışığı da eklendi.</td></tr>
+<tr><td>2</td><td>Oynatma ve hızlandırma kontrolleri; zaman kalırsa geri sarma</td><td><b>Tamam.</b></td></tr>
+<tr><td>3</td><td>Kuyruk verisinden ışık fazlarını yöneten pekiştirmeli öğrenme kontrolcüsü; Train tuşu</td><td><b>Tamam.</b> Derin Q-ağı (isteğe bağlı) da eklendi.</td></tr>
+<tr><td>4</td><td>Sonuç sayfasında yolculuk/bekleme süresi, kuyruk ve varan araç gibi ölçütler</td><td><b>Tamam.</b> Yaya beklemesi ve ısı haritası eklendi.</td></tr>
+<tr><td>5</td><td>Öğrenen kontrolcüyü sabit zamanlı ve kural tabanlı kontrolle karşılaştırmak</td><td><b>Tamam.</b> Çok kavşaklı deney yapıldı ve sonuç belgesi hazırlandı.</td></tr>
+</table>
+<p class="caption">Tablo 1. Proje hedeflerinin hafta sonundaki durumu</p>
+
+<h2>2. YÖNTEM VE BU HAFTA YAPILANLAR</h2>
+<p>Parantez içindeki kodlar iş planındaki görev numaralarıdır.</p>
+<div class="block">
+<p><b>T kavşağı ve yaya geçidi ışığı (S9):</b> Işık aracı artık iki yönlü düz bir yol hücresine yaya geçidi ışığı koyabiliyor. Yaya geçidi kavşağa bitişik hücreye konamıyor; editör bu durumda nedenini yazıyor. Yaya geçidinin iki fazı var: araçlara yeşil ve yayalara yeşil. Yayalar her geçide ortalama 40 sn'de bir gelecek şekilde, simülasyonun tohumundan türetilen bir rastgele sayı üreteciyle doğuyor; bu sayede geri sarma ve yeniden oynatma yine birebir aynı sonucu veriyor. Bekleyen yaya varsa ve araçlar en az 20 sn yeşil aldıysa ışık sarı ve tam kırmızıdan geçip 8 sn yaya fazı veriyor. Yaya geçitleri de kavşaklar gibi güvenlik katmanının arkasında: araç geçide ancak yeşilde ve geçidin çıkışında yer varsa giriyor. Yaya fazında geçidin üstünde araç bulunursa bu bir güvenlik ihlali olarak sayılıyor. T kavşağında fazlar giriş kollarına göre otomatik kuruluyor. Yeni demo haritası “T kavşağı ve yaya geçitleri” bir T kavşağı ve üç yaya geçidi içeriyor; bu haritaya düz talep profili atandı (Şekil 1).</p>
+<p><b>Isı haritası (O2):</b> Simülasyon her hücrede araçların durarak geçirdiği toplam süreyi tutuyor. M tuşu bu değeri, en çok beklenen hücreye göre oranlayıp yeşilden sarıya ve kırmızıya giden yarı saydam bir katman olarak sahnenin üstüne çiziyor (Şekil 2).</p>
+<p><b>Harita arka planı ve ölçek aracı (U6):</b> Editörde B tuşu bir PNG veya JPG harita görüntüsü seçtiriyor. Görüntü en-boy oranı korunarak ızgaranın altına, yolların altında kalacak şekilde seriliyor. PageUp ve PageDown saydamlığı %10'luk adımlarla değiştiriyor, N kaldırıyor. Altıncı araç olan “Ölçek” ile iki noktaya tıklanınca ilk seferde iki nokta arasındaki gerçek mesafe soruluyor ve ölçek (metre/hücre) hesaplanıyor; sonraki iki tıklama aradaki mesafeyi metre olarak gösteriyor (Şekil 3). Otomatik yol çıkarımı yapılmıyor.</p>
+<p><b>Çok kavşaklı deney (D3):</b> Kavşak tıkanma süresi ölçütü eklendi: bir kavşağın kollarında kuyruk varken 5 sn'den uzun süre hiçbir araç geçmezse, bu durumda geçen her saniye tıkanma sayılıyor. Komşu bilgili Q-learning ile yalnızca yerel durumu kullanan (bağımsız) Q-learning, aynı eğitimden sonra koridor ve 3×3 ızgara test senaryolarında aynı 30 tohumla karşılaştırıldı; farklar eşleştirilmiş t-testiyle [13] sınandı (Tablo 5, Şekil 4).</p>
+<p><b>Sonuç belgesi (D5):</b> Yöntemi, bütün test sonuçlarını, ayar karşılaştırmasını, çok kavşaklı deneyi, yaya geçidi ölçümlerini ve sınırlamaları (varsayımsal talep, göreli kıyas, tek şerit, kısa senaryolar, tek kavşaktaki zayıflık) içeren 4 sayfalık sonuç belgesi hazırlandı. Belgedeki tablolar ve grafikler sunumda doğrudan kullanılıyor.</p>
+<p><b>Sunum slaytları ve README (D6):</b> Her üyenin kendi bölümünü anlattığı 11 slaytlık final sunumu hazırlandı (simülasyon ve güvenlik: Hasan Cem Eren; kontrolcüler ve sonuçlar: Abdulkadir Uşakli; arayüz ve veri: Semih Arda Pirlioğlu). README; Windows ve Linux'ta derleme, testleri ve deneyleri çalıştırma, ekran ekran kullanım, dosya düzeni ve mimari bilgileriyle son haline getirildi.</p>
+<p><b>Derin Q-ağı (O3, isteğe bağlı):</b> Kontrolcü, Q-learning ile aynı durum bilgisini 12 sayıya çeviriyor (dört kolun kuyruğu, mevcut faz, fazda geçen süre, öndeki aracın beklemesi, yaklaşan araç, dolu çıkış ve toplam kuyruk bilgileri). Girdisi 12, gizli katmanı 16 nöron, çıktısı iki eylem (fazı koru / sonraki faza geç) olan bir ağ, Q-learning'le aynı ödül ve aynı eğitim senaryolarıyla 900 bölüm eğitildi; hedef ağ her bölümde güncelleniyor. Ağın ağırlıkları dqn.json dosyasına kaydediliyor ve uygulama açılışında yükleniyor. OpenWhiz kullanılmadı; ağ, motordan bağımsız küçük bir sınıf olarak elle yazıldı. DQN, karşılaştırma ekranında ve C tuşuyla seçilebilen dördüncü kontrolcü olarak çalışıyor.</p>
+</div>
+
+<!--SCREENSHOTS-->
+
+<h3>2.1. Görevlerin Doğrulanması</h3>
+<p>Her görevin “bitti sayılır” ölçütü test programıyla ve uygulama çalıştırılarak denendi; test programındaki 80 kontrolün tamamı geçti (Tablo 2).</p>
+<table>
+<tr><th style="width:30pt">Görev</th><th style="width:34%">Bitti sayılma ölçütü</th><th>Sonuç</th></tr>
+<tr><td>S9</td><td>T kavşağında ve yaya geçidi ışıklı haritada araçlar çarpışmadan geçiyor</td><td>Sağlandı: yeni demo haritasında, 30 tohumla ve üç kontrolcüyle yapılan 90 koşunun hepsinde bütün araçlar hedefe ulaştı. Çarpışma, çakışan yeşil ve yaya fazında geçitte araç bulunma sayısı sıfır; 761–781 yaya karşıya geçti (Tablo 4)</td></tr>
+<tr><td>O2</td><td>Isı haritası ekranda açılıp kapanıyor, akıcılık bozulmuyor</td><td>Sağlandı: M tuşu katmanı açıp kapatıyor; aynı koşuda ekran hızı ısı haritası kapalıyken saniyede 51–56, açıkken 56 kare ölçüldü. En çok beklenen hücrenin ışıklı kavşağın önündeki hücre olduğu test programında denetlendi</td></tr>
+<tr><td>U6</td><td>İki bilinen nokta arasındaki mesafe ölçekle doğru görünüyor</td><td>Sağlandı: örnek harita görüntüsü yüklendi ve saydamlığı ayarlandı; ölçek 1 hücre = 12,5 m iken, aralarında 8 hücre bulunan iki yaya geçidi arası 99,9 m ölçüldü (beklenen 100 m, Şekil 3)</td></tr>
+<tr><td>D3</td><td>Karşılaştırma tablosu sonuç belgesine eklendi</td><td>Sağlandı: koridor ve 3×3 ızgara sonuçları Tablo 5'te ve sonuç belgesinde</td></tr>
+<tr><td>D5</td><td>Sunumda doğrudan kullanılabilir tablo ve grafikler var</td><td>Sağlandı: sonuç belgesi tablolar ve 4 grafik içeriyor; grafikler sunum slaytlarında kullanıldı</td></tr>
+<tr><td>D6</td><td>Sunum provası yapıldı</td><td>Kısmen: slaytlar ve README hazır; prova final sunumundan önce 9. haftada yapılacak</td></tr>
+<tr><td>O3</td><td>Aynı karşılaştırma modunda tablolu Q ile kıyaslanıyor</td><td>Sağlandı: DQN karşılaştırma modunda ve deney programında Q-learning, Webster ve sabit zamanlıyla aynı harita ve tohumlarla koşuyor; kaydedilip yüklenen model aynı sonucu veriyor, çarpışma ve çakışan yeşil sıfır (Tablo 6)</td></tr>
+</table>
+<p class="caption">Tablo 2. Görevlerin bitti sayılma ölçütleri ve sonuçları</p>
+
+<h2>3. PROJE YÖNETİMİ</h2>
+<h3>3.1. Takım Üyeleri Tanımı</h3>
+<table>
+<tr><th class="center" style="width:40pt">Üye No</th><th class="center">Numara</th><th class="center">Adı Soyadı</th><th class="center">Görevi</th></tr>
+<tr><td class="center">1</td><td class="center">230260079</td><td class="center">Abdulkadir Uşakli</td><td class="center">Kontrolcü ve Eğitim Geliştiricisi / Test Sorumlusu</td></tr>
+<tr><td class="center">2</td><td class="center">230260078</td><td class="center">Hasan Cem Eren</td><td class="center">Simülasyon Tasarımcısı ve Geliştiricisi</td></tr>
+<tr><td class="center">3</td><td class="center">240260172</td><td class="center">Semih Arda Pirlioğlu</td><td class="center">Takım Kaptanı (Hafta 8) / Arayüz ve Veri Katmanı Geliştiricisi</td></tr>
+</table>
+
+<h3>3.2. Görev Dağılımı ve Bu Haftaki Durum</h3>
+<p>Görev dağılımı ve iş paketleri (İP) Hafta 2 raporundaki tanımlarla aynıdır.</p>
+<table>
+<tr><th style="width:80pt">Sorumlu</th><th style="width:48pt">İP</th><th>Bu hafta yapılan görevler</th><th style="width:60pt">Durum</th></tr>
+<tr><td>Hasan Cem Eren</td><td>İP 2, İP 3, İP 6</td><td>S9 T kavşağı ve yaya geçidi ışığı (yeni demo haritası dahil); O2 ısı haritası</td><td>Tamamlandı</td></tr>
+<tr><td>Abdulkadir Uşakli</td><td>İP 4, İP 6</td><td>D3 çok kavşaklı deney (kavşak tıkanma ölçütü dahil); D5 sonuç belgesi; O3 derin Q-ağı (DQN)</td><td>Tamamlandı</td></tr>
+<tr><td>Semih Arda Pirlioğlu</td><td>İP 3, İP 5, İP 7</td><td>U6 harita arka planı ve ölçek aracı; D6 sunum slaytları ve README</td><td>Tamamlandı (prova 9. haftada)</td></tr>
+<tr><td>Tüm Takım</td><td>İP 6, İP 7</td><td>Hata ayıklama ve entegrasyon, haftalık rapor</td><td>Tamamlandı</td></tr>
+</table>
+<p class="caption">Tablo 3. Üyelere göre bu haftaki görevler</p>
+
+<h2>4. SONUÇLAR VE DEĞERLENDİRME</h2>
+<p><b>Yaya geçitli harita (S9):</b> T kavşağı ve üç yaya geçidi bulunan haritada düz talep profiliyle (12:00, 5 dk) 30 tohum koşturuldu (Tablo 4). Üç kontrolcü de bütün koşuları tamamladı. Yaya fazları kontrolcüden bağımsız işlediği için ortalama yaya beklemesi üçünde de yaklaşık 9 sn'dir.</p>
+<table class="data">
+<tr><th>Kontrolcü</th><th class="num">Ort. araç beklemesi (sn)</th><th class="num">Ort. yaya beklemesi (sn)</th><th class="num">Karşıya geçen yaya</th><th class="num">Tamamlanan koşu</th><th class="num">Güvenlik ihlali</th></tr>
+<tr><td>Sabit zamanlı 20/20 sn</td><td class="num">22,4 (6,8)</td><td class="num">8,9 (1,4)</td><td class="num">781</td><td class="num">30 / 30</td><td class="num">0</td></tr>
+<tr><td>Webster</td><td class="num">20,7 (6,4)</td><td class="num">9,0 (1,3)</td><td class="num">761</td><td class="num">30 / 30</td><td class="num">0</td></tr>
+<tr><td>Q-learning</td><td class="num">21,3 (5,9)</td><td class="num">8,9 (1,4)</td><td class="num">765</td><td class="num">30 / 30</td><td class="num">0</td></tr>
+</table>
+<p class="caption">Tablo 4. T kavşağı ve yaya geçitleri haritası, 30 tekrar (parantez içinde standart sapma; güvenlik ihlali = çarpışma + çakışan yeşil + yaya fazında geçitte araç)</p>
+
+<p><b>Çok kavşaklı deney (D3):</b> 3×3 ızgarada komşu bilgisi, bağımsız Q-learning'e göre ortalama beklemeyi 2,1 sn ve kavşak tıkanma süresini 97 sn (%13) azalttı; iki fark da anlamlıdır (t = −9,0 ve t = −8,1; p &lt; 0,01). Koridorda bekleme 2,7 sn, tıkanma 11,7 sn azaldı, ancak bu farklar anlamlı değildir (t = −1,9 ve t = −1,8). Komşu bilgili Q-learning, iki haritada da en kısa tıkanma süresini veren kontrolcü oldu (Tablo 5, Şekil 4).</p>
+<table class="data">
+<tr><th>Harita</th><th>Kontrolcü</th><th class="num">Ort. bekleme (sn)</th><th class="num">Tıkanma süresi (sn)</th></tr>
+<tr><td rowspan="4">Koridor (3 kavşak)</td><td>Sabit zamanlı</td><td class="num">63,7</td><td class="num">370,1</td></tr>
+<tr><td>Webster</td><td class="num">43,8</td><td class="num">171,1</td></tr>
+<tr><td>Q-learning, bağımsız</td><td class="num">45,5</td><td class="num">132,5</td></tr>
+<tr><td>Q-learning, komşu bilgili</td><td class="num">42,8</td><td class="num">120,8</td></tr>
+<tr><td rowspan="4">3×3 ızgara (9 kavşak)</td><td>Sabit zamanlı</td><td class="num">32,3</td><td class="num">1.094,8</td></tr>
+<tr><td>Webster</td><td class="num">22,0</td><td class="num">718,1</td></tr>
+<tr><td>Q-learning, bağımsız</td><td class="num">20,3</td><td class="num">741,9</td></tr>
+<tr><td>Q-learning, komşu bilgili</td><td class="num">18,2</td><td class="num">644,9</td></tr>
+</table>
+<p class="caption">Tablo 5. Çok kavşaklı deney: test senaryoları (sabah piki, 5 dk), 30 tekrar ortalaması</p>
+
+<p><b>Derin Q-ağı (O3):</b> DQN, aynı eğitim senaryolarıyla eğitilip test senaryolarında aynı 30 tohumla koşturuldu (Tablo 6, Şekil 5). 3×3 ızgarada bütün kontrolcülerin en iyisi oldu (14,9 sn; Q-learning'e göre %18, Webster'a göre %32 daha az bekleme; Webster'a karşı eşleştirilmiş t-testi p &lt; 0,01). Eğitimde görülmemiş kasaba haritasında (24,8 sn) Webster'ın (22,1 sn) ve Q-learning'in (21,7 sn) gerisinde kaldı ve 25/30 koşuyu tamamladı (Q-learning 27/30). Tek kavşakta (81,8 sn) ve koridorda (66,0 sn) Q-learning'in de Webster'ın da gerisinde kaldı. Hiçbir senaryoda çarpışma olmadı.</p>
+<table class="data">
+<tr><th>Senaryo</th><th class="num">Sabit zamanlı</th><th class="num">Webster</th><th class="num">Q-learning</th><th class="num">DQN</th><th class="num">DQN biten koşu</th></tr>
+<tr><td>Tek kavşak</td><td class="num">43,3</td><td class="num">42,5</td><td class="num">58,7</td><td class="num">81,8</td><td class="num">30 / 30</td></tr>
+<tr><td>Koridor (3 kavşak)</td><td class="num">63,7</td><td class="num">43,8</td><td class="num">42,8</td><td class="num">66,0</td><td class="num">30 / 30</td></tr>
+<tr><td>3×3 ızgara (9 kavşak)</td><td class="num">32,3</td><td class="num">22,0</td><td class="num">18,2</td><td class="num">14,9</td><td class="num">30 / 30</td></tr>
+<tr><td>Kasaba (5 kavşak)*</td><td class="num">28,1</td><td class="num">22,1</td><td class="num">21,7</td><td class="num">24,8</td><td class="num">25 / 30</td></tr>
+</table>
+<p class="caption">Tablo 6. Dört kontrolcünün test senaryolarında ortalama beklemesi (sn), 30 tekrar (* kasaba haritası eğitimde kullanılmadı)</p>
+
+<!--CHARTS-->
+
+<p><b>Genel değerlendirme:</b> Projenin son ölçümlerine göre Q-learning kontrolcüsü birbirine yakın birden fazla kavşağın bulunduğu ağlarda sabit zamanlı kontrolden anlamlı biçimde iyidir. 3×3 ızgarada Webster'ı da anlamlı biçimde geçmektedir (bekleme %17 daha az) ve eğitimde görmediği kasaba haritasında Webster'la aynı düzeydedir. Tek ve yoğun bir kavşakta ise Webster'ın gerisinde kalmaktadır. Bu sonuçlar varsayımsal talep altındaki göreli bir karşılaştırmadır; ayrıntılar sonuç belgesindedir.</p>
+<p><b>Karşılaşılan sorunlar:</b></p>
+<ul>
+<li>Yaya geçidi ilk eklendiğinde, aynı şeritteki birkaç araç çıkıştaki aynı boş alanı kullanarak aynı anda geçide girme izni alabiliyordu. Bu yüzden ilk test koşusunda, kontrolcüye göre 21 ila 30 kez, yaya fazında geçidin üstünde araç kaldı. Yaya geçitleri de kavşaklar gibi doluluk kaydına alınarak sorun giderildi.</li>
+<li>Harita arka planı ilk denemede beyaz göründü: doku, verisi yüklenmeden önce modele bağlandığı için motor onu etkinleştirmiyordu. Sıra düzeltildi.</li>
+<li>DQN ilk denemede tek kavşakta ve koridorda sabit zamanlı kontrolün de gerisinde kaldı. Faz geçişi maliyetini 1'den 3'e çıkarmak bazı haritalarda iyileştirme, bazılarında kötüleşme getirdi (kasabada 24,8 sn'den 18,3 sn'ye, 3×3 ızgarada 14,9 sn'den 21,2 sn'ye). Ayar test sonuçlarına bakılarak seçilmedi; Q-learning'in seçili ayarı (1) korundu.</li>
+</ul>
+<p><b>Gelecek hafta (9. hafta):</b> Sunum provası ve final sunumu.</p>
+
+<h2>5. PROJE DOSYALARININ BULUNDUĞU LİNK(DRIVE, GITHUP VB.)</h2>
+<p>Proje dosyalarına (kaynak kod, README, sonuç belgesi ve sunum) aşağıdaki Google Drive bağlantısından erişilebilir:<br>
+<a href="https://drive.google.com/drive/folders/1XZFE6GSXN0eKXk0DMI9MiC7MbhBkLwUS?usp=sharing">https://drive.google.com/drive/folders/1XZFE6GSXN0eKXk0DMI9MiC7MbhBkLwUS?usp=sharing</a></p>
+
+<h2>KAYNAKLAR</h2>
+<div class="refs">
+<p>[1] Federal Highway Administration. (2008). <i>Traffic signal timing manual</i> (Rapor No. FHWA-HOP-08-024). U.S. Department of Transportation. Bölüm 1: https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter1.htm; Bölüm 5: https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter5.htm (Erişim tarihi: 7 Ekim 2026).</p>
+<p>[8] GlistEngine. (t.y.). <i>GlistEngine</i> [Yazılım deposu]. GitHub. https://github.com/GlistEngine/GlistEngine (Erişim tarihi: 7 Ekim 2026).</p>
+<p>[13] Law, A. M. (2015). <i>Simulation modeling and analysis</i> (5. bs.). McGraw-Hill Education.</p>
+<p>Not: Kaynak numaraları önceki raporlarla tutarlıdır; atıf yapılmayan kaynaklar önceki raporlardadır.</p>
+</div>
+
+</body>
+</html>

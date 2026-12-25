@@ -1,0 +1,5 @@
+var_n0_c0: training: neighbour info 0, switch cost 0.0, 900 episodes, 2131 states, epsilon 0.050, last 90 episodes mean wait 32.49 s
+var_n0_c1: training: neighbour info 0, switch cost 1.0, 900 episodes, 2398 states, epsilon 0.050, last 90 episodes mean wait 29.80 s
+var_n1_c0: training: neighbour info 1, switch cost 0.0, 900 episodes, 5393 states, epsilon 0.050, last 90 episodes mean wait 30.36 s
+var_n1_c1: training: neighbour info 1, switch cost 1.0, 900 episodes, 6234 states, epsilon 0.050, last 90 episodes mean wait 29.04 s
+var_n1_c3: training: neighbour info 1, switch cost 3.0, 900 episodes, 7674 states, epsilon 0.050, last 90 episodes mean wait 31.23 s

@@ -1,0 +1,2 @@
+bekleme.png|Şekil 3. Test senaryolarında ortalama bekleme süresi (30 tekrar ortalaması, hata çubukları %95 güven aralığı; * kasaba haritası eğitimde kullanılmadı)
+ogrenme_egrisi.png|Şekil 4. Q-learning öğrenme eğrisi: 900 eğitim bölümünde bölüm başına ortalama bekleme (bölümler üç harita ve üç talep profili arasında sırayla değişir)

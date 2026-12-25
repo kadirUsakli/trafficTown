@@ -1,0 +1,13 @@
+scenario,controller,n,wait_mean,wait_sd,wait_ci,travel_mean,travel_sd,finished,collisions,t_vs_fixed,t_vs_webster
+tek-sabah-test,Sabit zamanli 20/20 sn,30,43.346,4.321,1.613,55.432,4.465,30,0,0.000,0.000
+tek-sabah-test,Webster,30,42.531,5.543,2.069,54.375,5.578,30,0,-1.084,0.000
+tek-sabah-test,Q-learning,30,45.665,7.712,2.879,57.572,7.872,30,0,2.269,2.820
+koridor-sabah-test,Sabit zamanli 20/20 sn,30,63.700,6.975,2.604,80.699,6.839,30,0,0.000,0.000
+koridor-sabah-test,Webster,30,43.807,7.312,2.730,60.522,7.528,30,0,-20.332,0.000
+koridor-sabah-test,Q-learning,30,48.400,8.709,3.252,65.283,8.987,30,0,-8.864,2.329
+izgara-sabah-test,Sabit zamanli 20/20 sn,30,32.341,1.514,0.565,47.606,1.872,30,0,0.000,0.000
+izgara-sabah-test,Webster,30,21.969,1.115,0.416,36.825,1.424,30,0,-39.448,0.000
+izgara-sabah-test,Q-learning,30,28.333,1.617,0.604,43.124,1.935,30,0,-13.548,21.516
+kasaba-sabah-test,Sabit zamanli 20/20 sn,30,28.114,8.837,3.299,44.989,9.338,22,0,0.000,0.000
+kasaba-sabah-test,Webster,30,22.050,6.554,2.447,38.706,7.258,26,0,-4.130,0.000
+kasaba-sabah-test,Q-learning,30,23.085,5.797,2.165,39.543,6.509,26,0,-2.678,0.864

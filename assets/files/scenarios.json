@@ -1,0 +1,18 @@
+{
+  "note": "Eğitim ve test senaryoları. Test senaryoları eğitimde kullanılamaz; tohum aralıkları çakışmaz.",
+  "scenarios": [
+    {"name": "tek-sabah-egitim", "map": "single", "profile": "sabah", "starthour": 8.0, "duration": 300, "seeds": [101, 200], "set": "train"},
+    {"name": "tek-aksam-egitim", "map": "single", "profile": "aksam", "starthour": 17.5, "duration": 300, "seeds": [101, 200], "set": "train"},
+    {"name": "tek-duz-egitim", "map": "single", "profile": "duz", "starthour": 12.0, "duration": 300, "seeds": [101, 200], "set": "train"},
+    {"name": "koridor-sabah-egitim", "map": "corridor", "profile": "sabah", "starthour": 8.0, "duration": 300, "seeds": [101, 200], "set": "train"},
+    {"name": "koridor-aksam-egitim", "map": "corridor", "profile": "aksam", "starthour": 17.5, "duration": 300, "seeds": [101, 200], "set": "train"},
+    {"name": "koridor-duz-egitim", "map": "corridor", "profile": "duz", "starthour": 12.0, "duration": 300, "seeds": [101, 200], "set": "train"},
+    {"name": "izgara-sabah-egitim", "map": "grid", "profile": "sabah", "starthour": 8.0, "duration": 300, "seeds": [101, 200], "set": "train"},
+    {"name": "izgara-aksam-egitim", "map": "grid", "profile": "aksam", "starthour": 17.5, "duration": 300, "seeds": [101, 200], "set": "train"},
+    {"name": "izgara-duz-egitim", "map": "grid", "profile": "duz", "starthour": 12.0, "duration": 300, "seeds": [101, 200], "set": "train"},
+    {"name": "tek-sabah-test", "map": "single", "profile": "sabah", "starthour": 8.0, "duration": 300, "seeds": [1, 30], "set": "test"},
+    {"name": "koridor-sabah-test", "map": "corridor", "profile": "sabah", "starthour": 8.0, "duration": 300, "seeds": [1, 30], "set": "test"},
+    {"name": "izgara-sabah-test", "map": "grid", "profile": "sabah", "starthour": 8.0, "duration": 300, "seeds": [1, 30], "set": "test"},
+    {"name": "kasaba-sabah-test", "map": "town", "profile": "sabah", "starthour": 8.0, "duration": 300, "seeds": [1, 30], "set": "test"}
+  ]
+}

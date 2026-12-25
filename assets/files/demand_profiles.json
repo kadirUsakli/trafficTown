@@ -1,0 +1,30 @@
+{
+  "note": "Varsayımsal talep profilleri: gerçek trafik sayımına dayanmaz, yalnızca göreli karşılaştırma içindir.",
+  "unit": "araç/dakika (ağın tamamı için, saat başı değerleri arasında doğrusal geçiş)",
+  "profiles": [
+    {
+      "name": "sabah",
+      "label": "Sabah piki (varsayımsal)",
+      "hypothetical": true,
+      "rates": [6, 4, 3, 3, 4, 8, 18, 38, 48, 36, 26, 24, 26, 25, 24, 26, 30, 34, 30, 22, 16, 12, 9, 7]
+    },
+    {
+      "name": "aksam",
+      "label": "Akşam piki (varsayımsal)",
+      "hypothetical": true,
+      "rates": [7, 5, 4, 3, 3, 5, 10, 20, 26, 24, 22, 23, 25, 24, 25, 30, 38, 48, 44, 32, 22, 16, 12, 9]
+    },
+    {
+      "name": "gece",
+      "label": "Gece (varsayımsal)",
+      "hypothetical": true,
+      "rates": [22, 18, 14, 10, 6, 4, 4, 6, 8, 10, 12, 14, 16, 16, 16, 16, 18, 20, 24, 28, 32, 34, 32, 28]
+    },
+    {
+      "name": "duz",
+      "label": "Düz (varsayımsal)",
+      "hypothetical": true,
+      "rates": [24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24, 24]
+    }
+  ]
+}

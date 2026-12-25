@@ -1,0 +1,70 @@
+</head>
+<body>
+
+<div class="uni">T.C.<br>FIRAT ÜNİVERSİTESİ<br>MÜHENDİSLİK FAKÜLTESİ<br>BİLGİSAYAR MÜHENDİSLİĞİ<br>BİLGİSAYAR MÜHENDİSLİĞİ TASARIM DERSİ – 33. EKİP</div>
+<h1 class="form" style="text-align:center; font-size:12pt; margin-top:6pt">Simülasyonda Araç Yoğunluğuna Göre Trafik Işığı Sürelerinin Ayarlanması<br>SONUÇ BELGESİ</h1>
+<p style="text-align:center">Abdulkadir Uşakli (230260079) · Hasan Cem Eren (230260078) · Semih Arda Pirlioğlu (240260172)</p>
+
+<h2>1. Amaç</h2>
+<p>Bu çalışmada, kullanıcının çizdiği yol ağında trafik ışığı sürelerini kavşaklardaki anlık araç yoğunluğuna göre belirleyen bir pekiştirmeli öğrenme (Q-learning [10], [11]) kontrolcüsü geliştirildi ve aynı koşullarda sabit zamanlı kontrol ve kural tabanlı Webster kontrolü [16] ile karşılaştırıldı. Bütün deneyler GlistEngine [8] ile yazılan izometrik simülasyonun motordan bağımsız çekirdeğinde, çizimsiz olarak yapıldı.</p>
+
+<h2>2. Yöntem</h2>
+<div class="block">
+<p><b>Simülasyon:</b> Yol ağı bir ızgaradır; kavşaklar komşu yol sayısından otomatik tanınır. Araçlar Poisson sürecine göre doğar, en kısa yolu izler ve IDM araç takip modeliyle [15] hızlanıp yavaşlar. Simülasyon 1 sn'lik sabit adımla (10 alt adım) ilerler ve tohumlu rastgele sayı üretecini kullanır; aynı tohum her zaman aynı sonucu verir. Işıklar sarı (3 sn) ve tam kırmızı (1 sn) geçişleriyle çalışır. Kontrolcüden gelen her istek bir güvenlik katmanından geçer: çakışan yönlere aynı anda yeşil verilmez, en az 5 sn ve en çok 60 sn yeşil kuralı korunur ve çıkış yolunda yer yoksa araç kavşağa alınmaz. Yaya geçidi ışıklarında yaya varsa, araçlar en az 20 sn yeşil aldıktan sonra 8 sn yaya fazı verilir.</p>
+<p><b>Kontrolcüler:</b> <i>Sabit zamanlı</i> kontrol her faza 20 sn yeşil verir. <i>Webster</i> kontrol her 60 sn'de ölçtüğü akışlardan C = (1,5 L + 5) / (1 − Y) çevrim süresini ve fazların yeşil sürelerini hesaplar. <i>Q-learning</i> kontrolünün iki eylemi vardır: fazı korumak veya sonraki faza geçmek. Durum; dört kolun kuyruk düzeyi, yeşil yanan eksen, fazda geçen süre, öndeki aracın beklemesi, kırmızı yöne yaklaşan araç sayısı ve çıkış yolunun dolu olup olmadığıdır (49.152 durum). Kodlama haritadan bağımsızdır ve bütün ışıklar tek bir tabloyu paylaşır. Ödül, kuyruk ve beklemenin iki karar arasındaki azalmasıdır; her faz geçişinde ayrıca 1 birim maliyet düşülür.</p>
+<p><b>Eğitim ve test:</b> Eğitim kümesi tek kavşak, üç kavşaklı koridor ve 3×3 ızgara haritalarında sabah, akşam ve düz talep profilleriyle 900 koşudur (tohum 101–200). Test kümesi aynı üç haritada ve eğitimde hiç kullanılmayan kasaba haritasında, sabah pikinde 30'ar koşudur (tohum 1–30). Eğitimde bağımsız koşular paralel iş parçacıklarında yürütülür; Q tablosu güncellemeleri tek iş parçacığında yapılır. Testte öğrenme kapalıdır ve üç kontrolcü her tohumda aynı araç listesiyle koşar.</p>
+<p><b>İstatistik:</b> Her senaryo ve kontrolcü için ortalama, standart sapma ve %95 güven aralığı hesaplandı; kontrolcüler aynı tohumlarla koştuğu için farklar eşleştirilmiş t-testiyle [13] (29 serbestlik derecesi) sınandı. Bütün değerler <i>tests/experiments.cpp</i> programıyla yeniden üretilebilir.</p>
+</div>
+
+<h2>3. Sonuçlar</h2>
+<p><b>Ana karşılaştırma</b> (Tablo 1, Şekil 1): Q-learning, 3×3 ızgarada ortalama beklemeyi sabit zamanlı kontrole göre %44, Webster'a göre %17 azalttı (ikisinde de p &lt; 0,01). Koridorda sabit zamanlıdan %33 daha az bekletti (p &lt; 0,01) ve Webster'la aynı düzeydeydi (fark anlamlı değil). Eğitimde görülmeyen kasaba haritasında sabit zamanlıdan %23 iyi (p &lt; 0,01) ve Webster'la aynı düzeydeydi. Tek kavşakta ise Q-learning (58,7 sn) sabit zamanlı (43,3 sn) ve Webster (42,5 sn) kontrolün gerisinde kaldı. Hiçbir koşuda çarpışma veya çakışan yeşil görülmedi.</p>
+<table class="data">
+<tr><th>Senaryo</th><th>Kontrolcü</th><th class="num">Ort. bekleme (sn)</th><th class="num">Ort. yolculuk (sn)</th><th class="num">Tamamlanan koşu</th><th class="num">Çarpışma</th></tr>
+<!--TABLE4-->
+</table>
+<p class="caption">Tablo 1. Test senaryoları, 30 tekrar ortalaması, parantez içinde standart sapma (* kasaba haritası eğitimde kullanılmadı)</p>
+
+<!--CHARTS-->
+
+<p><b>Ayarların etkisi</b> (Şekil 2): Komşu bilgisi açıkken faz geçişi maliyeti tek kavşakta beklemeyi azaltıyor (maliyet 0'da 69,2 sn, 1'de 58,7 sn, 3'te 45,7 sn), ama 3×3 ızgarada artırıyor (14,1 → 18,2 → 28,3 sn). Komşu bilgisi koridorda ve ızgarada beklemeyi her iki maliyet değerinde de azalttı. Kullanılan ayar test kümesine bakılmadan, eğitimin son 90 bölümündeki ortalama beklemeye göre seçildi.</p>
+
+<p><b>Çok kavşaklı deney</b> (Tablo 2, Şekil 3): Komşu bilgili Q-learning, bağımsız (yalnızca yerel durum kullanan) Q-learning ile karşılaştırıldı. Kavşak tıkanma süresi, bir kavşakta kuyruk varken 5 sn'den uzun süre hiç araç geçmeyen saniyelerin toplamıdır. 3×3 ızgarada komşu bilgisi ortalama beklemeyi 2,1 sn, tıkanma süresini 97 sn (%13) azalttı (ikisinde de p &lt; 0,01). Koridorda da her iki ölçüt azaldı (2,7 sn ve 11,7 sn), ancak fark istatistiksel olarak anlamlı değildir.</p>
+<table class="data">
+<tr><th>Harita</th><th>Kontrolcü</th><th class="num">Ort. bekleme (sn)</th><th class="num">Tıkanma süresi (sn)</th></tr>
+<tr><td rowspan="4">Koridor (3 kavşak)</td><td>Sabit zamanlı</td><td class="num">63,7</td><td class="num">370,1</td></tr>
+<tr><td>Webster</td><td class="num">43,8</td><td class="num">171,1</td></tr>
+<tr><td>Q-learning, bağımsız</td><td class="num">45,5</td><td class="num">132,5</td></tr>
+<tr><td>Q-learning, komşu bilgili</td><td class="num">42,8</td><td class="num">120,8</td></tr>
+<tr><td rowspan="4">3×3 ızgara (9 kavşak)</td><td>Sabit zamanlı</td><td class="num">32,3</td><td class="num">1.094,8</td></tr>
+<tr><td>Webster</td><td class="num">22,0</td><td class="num">718,1</td></tr>
+<tr><td>Q-learning, bağımsız</td><td class="num">20,3</td><td class="num">741,9</td></tr>
+<tr><td>Q-learning, komşu bilgili</td><td class="num">18,2</td><td class="num">644,9</td></tr>
+</table>
+<p class="caption">Tablo 2. Çok kavşaklı deney, 30 tekrar ortalaması</p>
+
+<p><b>Yaya geçitleri ve T kavşağı:</b> Bir T kavşağı ve üç yaya geçidi ışığı bulunan haritada (düz talep profili, 30 koşu) üç kontrolcüyle bütün araçlar hedefe ulaştı. Çarpışma, çakışan yeşil ve yaya fazında geçidin üstünde araç bulunma sayısı her koşuda sıfırdı. Ortalama araç beklemesi sabit zamanlıda 22,4 sn, Webster'da 20,7 sn, Q-learning'de 21,3 sn; ortalama yaya beklemesi üçünde de yaklaşık 9 sn idi.</p>
+
+<h2>4. Sınırlamalar</h2>
+<ul>
+<li><b>Varsayımsal talep:</b> Talep profilleri gerçek trafik sayımına dayanmaz. Sonuçlar mutlak değerler olarak değil, kontrolcülerin aynı koşullardaki göreli karşılaştırması olarak okunmalıdır.</li>
+<li><b>Basitleştirilmiş model:</b> Her yönde tek şerit vardır; sola dönüş cebi, korumalı sola dönüş fazı, sürücü hatası ve yaya akışı ayrıntılı modellenmedi. Yayalar yalnızca bekleme ve geçiş zamanı olarak temsil edilir.</li>
+<li><b>Kısa senaryolar:</b> Test senaryoları 5 dakikalık sabah pikidir; gün boyu değişen talepte ve çok daha büyük ağlarda sonuçlar farklı olabilir.</li>
+<li><b>Tek kavşak:</b> Q-learning, bütün trafiğin tek ışıktan geçtiği yoğun kavşakta sabit zamanlı ve Webster kontrolün gerisinde kaldı. Faz geçişi maliyeti bu durumu iyileştiriyor, fakat çok kavşaklı haritalarda kötüleştiriyor; tek bir ayar her haritada en iyisi değil.</li>
+<li><b>Tablolu öğrenme:</b> Durum uzayı elle ayrıklaştırıldı. Derin Q-ağı (O3) küçük bir ağla denendi: 3×3 ızgarada en iyi kontrolcü oldu (14,9 sn), ancak tek kavşakta (81,8 sn) ve koridorda (66,0 sn) tablolu Q-learning ve Webster'ın gerisinde kaldı; ağın hiperparametreleri ayrıca ayarlanmadı.</li>
+</ul>
+
+<h2>5. Sonuç</h2>
+<p>Kuyruk ve komşu kavşak bilgisiyle eğitilen Q-learning kontrolcüsü, birbirine yakın birden fazla kavşağın bulunduğu ağlarda (koridor, 3×3 ızgara, kasaba) sabit zamanlı kontrolden anlamlı biçimde daha az bekletti; 3×3 ızgarada kural tabanlı Webster kontrolünü de anlamlı biçimde geçti ve eğitimde görmediği bir haritada Webster'la aynı düzeyde kaldı. Komşu kavşak bilgisi özellikle 3×3 ızgarada kavşak tıkanmalarını azalttı. Tek ve yoğun bir kavşakta ise öğrenen kontrolcü Webster'ın gerisinde kaldı. Bu sonuçlar varsayımsal talep altındaki göreli bir karşılaştırmadır.</p>
+
+<h2>KAYNAKLAR</h2>
+<div class="refs">
+<p>[8] GlistEngine. (t.y.). <i>GlistEngine</i> [Yazılım deposu]. GitHub. https://github.com/GlistEngine/GlistEngine</p>
+<p>[10] Sutton, R. S., &amp; Barto, A. G. (2018). <i>Reinforcement learning: An introduction</i> (2. bs.). MIT Press.</p>
+<p>[11] Watkins, C. J. C. H., &amp; Dayan, P. (1992). Q-learning. <i>Machine Learning, 8</i>, 279–292.</p>
+<p>[13] Law, A. M. (2015). <i>Simulation modeling and analysis</i> (5. bs.). McGraw-Hill Education.</p>
+<p>[15] Treiber, M., Hennecke, A., &amp; Helbing, D. (2000). Congested traffic states in empirical observations and microscopic simulations. <i>Physical Review E, 62</i>(2), 1805–1824.</p>
+<p>[16] Webster, F. V. (1958). <i>Traffic signal settings</i> (Road Research Technical Paper No. 39). Her Majesty's Stationery Office.</p>
+</div>
+
+</body>
+</html>

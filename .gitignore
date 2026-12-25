@@ -1,0 +1,12 @@
+tum_kodlar.txt
+.DS_Store
+build/
+DerivedData/
+__pycache__/
+*.pdf
+*.zip
+*.exe
+*.command
+*.bat
+.env
+.env.*

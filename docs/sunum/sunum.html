@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Trafik Kasabası - Final Sunumu</title>
+<style>
+@page { size: 297mm 167mm; margin: 0; }
+body { margin: 0; font-family: "Noto Sans", Arial, sans-serif; color: #3a2c20; }
+section { width: 297mm; height: 167mm; box-sizing: border-box; padding: 12mm 16mm 10mm 16mm; page-break-after: always; background: #f6efe3; position: relative; overflow: hidden; }
+section:last-child { page-break-after: auto; }
+h1 { font-size: 26pt; margin: 0 0 4mm 0; color: #4a3422; }
+h2 { font-size: 20pt; margin: 0 0 5mm 0; color: #4a3422; border-bottom: 1.2pt solid #c49a68; padding-bottom: 2mm; }
+p, li { font-size: 13pt; line-height: 1.35; }
+ul { margin: 0; padding-left: 7mm; }
+li { margin-bottom: 2mm; }
+.who { position: absolute; right: 16mm; top: 13mm; font-size: 10pt; color: #8c6a48; }
+.foot { position: absolute; left: 16mm; bottom: 6mm; font-size: 8.5pt; color: #a08060; }
+.cols { display: flex; gap: 8mm; align-items: flex-start; }
+.cols > div { flex: 1; }
+img { max-width: 100%; border: 0.6pt solid #b9a184; }
+.small li { font-size: 11.5pt; }
+.big { font-size: 34pt; font-weight: bold; color: #3b7dc4; }
+.title { background: #4a3422; color: #f6efe3; }
+.title h1 { color: #f6efe3; font-size: 30pt; margin-top: 30mm; }
+.title p { font-size: 14pt; color: #e8d8c0; }
+table { border-collapse: collapse; font-size: 11pt; }
+td, th { border: 0.6pt solid #b9a184; padding: 1.2mm 3mm; text-align: right; }
+th { background: #eadcc6; }
+td:first-child, th:first-child { text-align: left; }
+</style>
+</head>
+<body>
+
+<section class="title">
+<h1>Simülasyonda Araç Yoğunluğuna Göre<br>Trafik Işığı Sürelerinin Ayarlanması</h1>
+<p>Bilgisayar Mühendisliği Tasarım Dersi – 33. Ekip<br>Abdulkadir Uşakli · Hasan Cem Eren · Semih Arda Pirlioğlu</p>
+<p style="margin-top:18mm; font-size:11pt">Fırat Üniversitesi, Mühendislik Fakültesi</p>
+</section>
+
+<section>
+<h2>Problem ve amaç</h2>
+<div class="cols"><div>
+<ul>
+<li>Sabit zamanlı ışıklar değişen trafik yoğunluğuna uyum sağlayamaz.</li>
+<li>Amaç: kavşaklardaki kuyruk ve beklemeye göre ışık sürelerini belirleyen <b>öğrenen bir kontrolcü</b> (Q-learning).</li>
+<li>Kullanıcı kendi yol ağını çizer; simülasyon izometrik 3B olarak izlenir.</li>
+<li>Öğrenen kontrolcü, <b>sabit zamanlı</b> ve kural tabanlı <b>Webster</b> kontrolle aynı koşullarda karşılaştırılır.</li>
+</ul>
+</div><div><img src="ekran_menu.png"></div></div>
+<div class="foot">GlistEngine (C++) · motordan bağımsız simülasyon çekirdeği · 80 otomatik test</div>
+</section>
+
+<section>
+<h2>Simülasyon</h2><div class="who">Hasan Cem Eren</div>
+<div class="cols"><div class="small">
+<ul>
+<li>Izgara tabanlı yol ağı; kavşaklar komşu yol sayısından otomatik tanınır, en kısa yol ile rota.</li>
+<li>Araçlar Poisson sürecine göre doğar, IDM araç takip modeliyle hızlanır ve yavaşlar.</li>
+<li>1 sn'lik sabit adım, tohumlu rastgele sayı: <b>aynı tohum, aynı sonuç</b>. Geri sarma bu sayede birebir aynı.</li>
+<li>Tıkanma ve zaman aşımı yönetimi, T kavşağı, yaya geçidi ışıkları, ısı haritası.</li>
+<li>Çizimsiz hızlı koşu: 5 dakikalık simülasyon birkaç milisaniyede.</li>
+</ul>
+</div><div><img src="ekran_simulasyon.png"></div></div>
+</section>
+
+<section>
+<h2>Güvenlik katmanı</h2><div class="who">Hasan Cem Eren</div>
+<div class="cols"><div>
+<ul>
+<li>Kontrolcünün her isteği güvenlik katmanından geçer.</li>
+<li>Çakışan yönlere aynı anda yeşil verilmez.</li>
+<li>En az 5 sn, en çok 60 sn yeşil; 3 sn sarı + 1 sn tam kırmızı.</li>
+<li>Çıkış yolunda yer yoksa araç kavşağa alınmaz.</li>
+<li>Yaya fazında geçidin üstünde araç kalmaz.</li>
+<li><b>Tüm deneylerde çarpışma ve çakışan yeşil: 0</b></li>
+</ul>
+</div><div><img src="ekran_yaya.png"><p style="font-size:10pt">T kavşağı ve yaya geçitleri: yayalar bekliyor ve karşıya geçiyor</p></div></div>
+</section>
+
+<section>
+<h2>Kontrolcüler</h2><div class="who">Abdulkadir Uşakli</div>
+<div class="cols"><div class="small">
+<ul>
+<li><b>Sabit zamanlı:</b> her faza 20 sn yeşil.</li>
+<li><b>Webster:</b> 60 sn'de bir ölçülen akışlardan C = (1,5 L + 5) / (1 − Y).</li>
+<li><b>Q-learning:</b> eylem = fazı koru / sonraki faza geç.</li>
+<li>Durum: 4 kolun kuyruk düzeyi, yeşil eksen, fazda geçen süre, öndeki aracın beklemesi, <b>kırmızı yöne yaklaşan araç</b>, <b>dolu çıkış</b> (49.152 durum).</li>
+<li>Ödül: kuyruk ve beklemedeki azalma − faz geçişi maliyeti.</li>
+<li>Kodlama haritadan bağımsız; bütün ışıklar tek tabloyu paylaşır.</li>
+</ul>
+</div><div class="small">
+<ul>
+<li><b>Eğitim:</b> 3 harita × 3 talep profili, 900 koşu (tohum 101–200).</li>
+<li><b>Test:</b> 4 harita × 30 koşu (tohum 1–30); kasaba haritası eğitimde hiç kullanılmadı.</li>
+<li>Paralel eğitim: bağımsız koşular iş parçacıklarında, Q güncellemeleri tek iş parçacığında. 900 bölüm: 10,2 sn → 2,4 sn (16 iş parçacığı).</li>
+<li>İstatistik: ortalama, %95 güven aralığı, eşleştirilmiş t-testi.</li>
+</ul>
+</div></div>
+</section>
+
+<section>
+<h2>Sonuçlar: ortalama bekleme</h2><div class="who">Abdulkadir Uşakli</div>
+<div class="cols"><div style="flex:1.5"><img src="bekleme.png"></div><div class="small">
+<ul>
+<li><b>3×3 ızgara:</b> sabit zamanlıya göre %44, Webster'a göre %17 daha az bekleme (p &lt; 0,01).</li>
+<li><b>Koridor:</b> sabit zamanlıya göre %33 az (p &lt; 0,01), Webster'la aynı düzeyde.</li>
+<li><b>Kasaba (görülmemiş harita):</b> sabit zamanlıya göre %23 az, Webster'la aynı düzeyde.</li>
+<li><b>Tek kavşak:</b> Q-learning (58,7 sn) Webster'ın (42,5 sn) gerisinde.</li>
+<li><b>DQN:</b> 3×3 ızgarada en iyi (14,9 sn); tek kavşakta 81,8, koridorda 66,0 sn.</li>
+</ul>
+</div></div>
+<div class="foot">30 tekrar, hata çubukları %95 güven aralığı. Talep profilleri varsayımsaldır; sonuçlar göreli karşılaştırmadır.</div>
+</section>
+
+<section>
+<h2>Komşu kavşak bilgisi ve tıkanma</h2><div class="who">Abdulkadir Uşakli</div>
+<div class="cols"><div style="flex:1.5"><img src="d3.png"></div><div class="small">
+<ul>
+<li>Tıkanma süresi: kuyruk varken 5 sn'den uzun araç geçmeyen saniyeler.</li>
+<li>3×3 ızgarada komşu bilgisi beklemeyi 2,1 sn, tıkanmayı %13 azalttı (p &lt; 0,01).</li>
+<li>Koridorda da azalma var, ancak anlamlı değil.</li>
+<li>Faz geçişi maliyeti tek kavşağa yarıyor, ızgaraya zarar veriyor: tek ayar her haritada en iyi değil.</li>
+</ul>
+</div></div>
+</section>
+
+<section>
+<h2>Arayüz</h2><div class="who">Semih Arda Pirlioğlu</div>
+<div class="cols"><div><img src="ekran_karsilastirma.png"><p style="font-size:10pt">Karşılaştırma modu: aynı harita ve tohumlar, t-testi</p></div><div><img src="ekran_egitim.png"><p style="font-size:10pt">Train: arka planda eğitim, ilerleme ve öğrenme eğrisi</p></div></div>
+<ul class="small"><li>Ana menü, yeni simülasyon ekranı, editör (yol, ışık, tek yön, uç nokta, ölçek), Esc menüsü, oynatma düğmeleri ve geri sarma.</li></ul>
+</section>
+
+<section>
+<h2>Veri katmanı ve araçlar</h2><div class="who">Semih Arda Pirlioğlu</div>
+<div class="cols"><div><img src="ekran_gecmis.png"><p style="font-size:10pt">SQLite geçmiş kayıtları: tıklanan kayıt aynı tohumla yeniden oynatılır</p></div><div><img src="ekran_arkaplan.png"><p style="font-size:10pt">Harita arka planı ve ölçek aracı (örnek görüntü)</p></div></div>
+<ul class="small"><li>Bozuk veya kilitli veritabanında uygulama mesaj verip çalışmaya devam eder · sonuçlar CSV olarak (Türkçe Excel uyumlu) dışa aktarılır · ısı haritası.</li></ul>
+</section>
+
+<section>
+<h2>Sınırlamalar ve sonuç</h2>
+<div class="cols"><div class="small">
+<p><b>Sınırlamalar</b></p>
+<ul>
+<li>Talep profilleri varsayımsal; sonuçlar göreli karşılaştırmadır.</li>
+<li>Tek şerit, korumalı sola dönüş yok, basit yaya modeli.</li>
+<li>Test senaryoları 5 dakikalık sabah piki.</li>
+<li>Tek ve yoğun kavşakta Q-learning Webster'ın gerisinde.</li>
+<li>DQN (derin Q-ağı) yalnızca 3×3 ızgarada en iyi; tek kavşakta ve koridorda zayıf, ayarları ayrıca yapılmadı.</li>
+</ul>
+</div><div class="small">
+<p><b>Sonuç</b></p>
+<ul>
+<li>Birbirine yakın kavşaklarda Q-learning sabit zamanlıdan anlamlı biçimde iyi.</li>
+<li>3×3 ızgarada Webster'ı da anlamlı biçimde geçti.</li>
+<li>Görülmemiş haritada Webster düzeyinde genelledi.</li>
+<li>Komşu bilgisi ızgarada tıkanmaları azalttı.</li>
+</ul>
+</div></div>
+</section>
+
+<section class="title">
+<h1 style="margin-top:42mm">Teşekkürler</h1>
+<p>Canlı demo: demo haritaları → karşılaştırma modu → Train</p>
+</section>
+
+</body>
+</html>
